@@ -1,0 +1,334 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public-safe user preference and studio profile document anchored to Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Authentication user ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown in the studio header.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Optional Google profile avatar URL.",
+          "maxLength": 500
+        },
+        "preferredCurrency": {
+          "type": "string",
+          "description": "Preferred pricing currency on the Packages page.",
+          "enum": ["PKR", "USD"]
+        },
+        "savedPackageIds": {
+          "type": "array",
+          "description": "Bounded list of bookmarked package identifiers (max 10)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-update timestamp."
+        }
+      },
+      "required": ["uid", "displayName", "preferredCurrency", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII record for authenticated studio clients.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified corporate or personal email address.",
+          "minLength": 3,
+          "maxLength": 254
+        },
+        "company": {
+          "type": "string",
+          "description": "Optional organization name.",
+          "maxLength": 160
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp."
+        }
+      },
+      "required": ["uid", "email", "createdAt", "updatedAt"]
+    },
+    "UserSubmission": {
+      "title": "UserSubmission",
+      "description": "Package Finder or Client Onboarding submission persisted to an authenticated user's Firestore workspace.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique submission identifier.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "type": {
+          "type": "string",
+          "description": "Origin flow type.",
+          "enum": ["package_finder", "package-finder", "client-onboarding", "client_onboarding"]
+        },
+        "stage": {
+          "type": "string",
+          "description": "Selected studio engagement stage.",
+          "enum": ["launch", "grow", "outsource", "audit"]
+        },
+        "disciplines": {
+          "type": "array",
+          "description": "Selected studio service disciplines (max 10)."
+        },
+        "timeline": {
+          "type": "string",
+          "description": "Requested timeline label.",
+          "maxLength": 120
+        },
+        "budgetRange": {
+          "type": "string",
+          "description": "Target engagement scale.",
+          "maxLength": 120
+        },
+        "name": {
+          "type": "string",
+          "description": "Contact name.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Contact email.",
+          "minLength": 3,
+          "maxLength": 254
+        },
+        "company": {
+          "type": "string",
+          "description": "Company or brand name.",
+          "maxLength": 160
+        },
+        "brief": {
+          "type": "string",
+          "description": "Project objectives and summary.",
+          "maxLength": 4000
+        },
+        "recommendedPackage": {
+          "type": "string",
+          "description": "Calculated recommended studio package.",
+          "maxLength": 240
+        },
+        "estimatedBudget": {
+          "type": "string",
+          "description": "Estimated budget band.",
+          "maxLength": 120
+        },
+        "turnaround": {
+          "type": "string",
+          "description": "Estimated turnaround window.",
+          "maxLength": 120
+        },
+        "status": {
+          "type": "string",
+          "description": "Workflow status.",
+          "enum": ["new", "contacted", "scoped", "in_progress"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-update timestamp."
+        }
+      },
+      "required": ["id", "uid", "type", "stage", "name", "email", "status", "createdAt", "updatedAt"]
+    },
+    "InsightArticle": {
+      "title": "InsightArticle",
+      "description": "Editorial insight essay stored for studio CMS sync.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Brand Strategy",
+            "Creative Intelligence",
+            "AI & Automation",
+            "E-Commerce Growth",
+            "Market Perspectives"
+          ]
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "content": {
+          "type": "array",
+          "description": "Article paragraphs (max 30)."
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "readTime": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "title", "category", "excerpt", "createdAt", "updatedAt"]
+    },
+    "CaseStudy": {
+      "title": "CaseStudy",
+      "description": "Portfolio case study record for studio CMS sync.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "number": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "client": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "industry": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "tagline": {
+          "type": "string",
+          "maxLength": 260
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "tags": {
+          "type": "array",
+          "description": "Bounded tag array (max 10)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "client", "industry", "description", "createdAt", "updatedAt"]
+    },
+    "AdminRegistry": {
+      "title": "AdminRegistry",
+      "description": "Trusted admin role mapping document.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Authenticated user profile and studio preferences (currency, saved packages)."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": "UserPrivateInfo",
+      "description": "Owner-only isolated PII document under the user parent document."
+    },
+    "/users/{userId}/submissions/{submissionId}": {
+      "schema": "UserSubmission",
+      "description": "Authenticated client's submitted Package Finder briefs and onboarding records."
+    },
+    "/insights/{articleId}": {
+      "schema": "InsightArticle",
+      "description": "Published studio Insights articles."
+    },
+    "/caseStudies/{studyId}": {
+      "schema": "CaseStudy",
+      "description": "Published studio portfolio Case Studies."
+    },
+    "/admins/{userId}": {
+      "schema": "AdminRegistry",
+      "description": "Studio Partner admin registry documents."
+    }
+  }
+}

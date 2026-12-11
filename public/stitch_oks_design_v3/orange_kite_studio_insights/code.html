@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"signature-orange-tint":"#FDF2E9","canvas-white":"#FFFFFF","on-primary-container":"#a3faef","signature-orange-hover":"#CF6D17","secondary-fixed":"#ffdcc5","sand-beige-light":"#F7F4EE","surface":"#fcf9f8","error-container":"#ffdad6","deep-teal-soft":"#E6F2F0","on-background":"#1b1c1c","inverse-on-surface":"#f3f0f0","on-tertiary-container":"#f5e8d7","on-error-container":"#93000a","on-secondary-container":"#663100","surface-container-highest":"#e4e2e1","on-primary-fixed":"#00201d","surface-container-lowest":"#ffffff","secondary":"#944a00","on-surface":"#1b1c1c","primary-fixed-dim":"#80d5cb","on-secondary":"#ffffff","primary-container":"#0f766e","sand-beige":"#E8DCCB","on-tertiary-fixed":"#201b10","charcoal-body":"#2C2C2C","tertiary":"#585043","surface-container-high":"#eae7e7","outline-variant":"#bdc9c6","on-secondary-fixed-variant":"#713700","surface-tint":"#006a63","tertiary-container":"#71685a","charcoal-muted":"#545454","on-tertiary":"#ffffff","deep-teal-dark":"#0A4E49","secondary-container":"#fc8f34","signature-orange":"#E67E22","primary-fixed":"#9cf2e8","tertiary-fixed":"#ede1d0","surface-variant":"#e4e2e1","on-secondary-fixed":"#301400","primary":"#005c55","surface-container-low":"#f6f3f2","secondary-fixed-dim":"#ffb783","on-primary":"#ffffff","surface-container":"#f0eded","on-tertiary-fixed-variant":"#4d4639","surface-bright":"#fcf9f8","on-primary-fixed-variant":"#00504a","outline":"#6e7977","inverse-primary":"#80d5cb","error":"#ba1a1a","deep-teal":"#0F766E","on-surface-variant":"#3e4947","background":"#fcf9f8","on-error":"#ffffff","inverse-surface":"#303030","tertiary-fixed-dim":"#d0c5b5","surface-dim":"#dcd9d9"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xs":"0.25rem","gutter":"1.5rem","space-xl":"2.5rem","margin-tablet":"2rem","space-md":"1rem","margin":"4rem","gutter-tablet":"1.25rem","space-3xl":"6.5rem","gutter-mobile":"1rem","space-lg":"1.5rem","space-2xl":"4rem","space-sm":"0.5rem","margin-mobile":"1.25rem"},fontFamily:{"label-md":["Inter"],"display-hero":["Playfair Display"],"subheading":["Inter"],"headline-md-mobile":["Playfair Display"],"body-lg":["Inter"],"headline-lg-mobile":["Playfair Display"],"label-lg":["Inter"],"label-sm":["Inter"],"body-sm":["Inter"],"headline-md":["Playfair Display"],"display-hero-mobile":["Playfair Display"],"body-md":["Inter"],"headline-sm":["Inter"],"headline-lg":["Playfair Display"]},fontSize:{"label-md":["0.75rem",{"lineHeight":"1.2","letterSpacing":"0.08em","fontWeight":"600"}],"display-hero":["4.5rem",{"lineHeight":"1.08","letterSpacing":"-0.025em","fontWeight":"700"}],"subheading":["1.125rem",{"lineHeight":"1.45","letterSpacing":"-0.005em","fontWeight":"500"}],"headline-md-mobile":["1.75rem",{"lineHeight":"1.25","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["1.125rem",{"lineHeight":"1.65","letterSpacing":"0em","fontWeight":"400"}],"headline-lg-mobile":["2rem",{"lineHeight":"1.2","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"600"}],"label-sm":["0.6875rem",{"lineHeight":"1.2","letterSpacing":"0.04em","fontWeight":"500"}],"body-sm":["0.875rem",{"lineHeight":"1.5","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["2.25rem",{"lineHeight":"1.25","letterSpacing":"-0.015em","fontWeight":"600"}],"display-hero-mobile":["2.75rem",{"lineHeight":"1.15","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["1rem",{"lineHeight":"1.6","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["1.375rem",{"lineHeight":"1.35","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["3rem",{"lineHeight":"1.15","letterSpacing":"-0.02em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="flex items-center gap-3.5 group" data-path="home" href="#"><img alt="Orange Kite Studio Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1URBz33YUnZyJrX9DX6-YOWJ2dzMXfBxtUrpPn5wDbb9WRsonmaCwiLYkaPUfPgkhufd85pzTA2PXGfgPbYVJSMAVNQEgNWKNspX02Ff3Dvp8htN1AZzKqCCRVdvGJ569sibeV17ogDXLwdHztFqY5YMmphuR6hWIaPUj-GyX9qyum0jtUIkAQxYUj1-DrnlOERVJe81ypGZFQ47Cdv7f4ih2O0fTOPDW8DEiTx9Zhi"/><span class="font-label-lg text-label-lg tracking-[0.2em] uppercase text-on-surface group-hover:text-primary transition-colors">Orange Kite Studio</span></a><nav class="hidden lg:flex items-center gap-9" data-active-classes="text-primary font-semibold relative after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:right-0 after:h-0.5 after:bg-primary after:rounded-full"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="work" href="#">Work</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="services" href="#">Services</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="packages" href="#">Packages</a><a class="font-body-sm text-body-sm text-primary font-semibold relative after:content-[''] after:absolute after:-bottom-1.5 after:left-0 after:right-0 after:h-0.5 after:bg-primary after:rounded-full hover:text-on-surface transition-colors tracking-wide" data-path="insights" href="#">Insights</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="about" href="#">About</a></nav><div class="flex items-center gap-5"><a class="inline-flex items-center justify-center px-6 py-2.5 rounded-lg bg-signature-orange text-on-secondary font-label-md text-label-md tracking-wider uppercase shadow-[0_2px_10px_rgba(230,126,34,0.25)] hover:bg-signature-orange-hover hover:text-on-secondary transition-all transform hover:-translate-y-0.5" data-path="start-a-project" href="#">Start a Project</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: EDITORIAL HEADER & DISPATCH NAV -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-12 lg:pt-16 pb-10">
+<div class="flex flex-col gap-6 max-w-4xl">
+<div class="inline-flex items-center gap-3">
+<span class="w-2.5 h-2.5 rounded-full bg-signature-orange animate-pulse"></span>
+<span class="font-label-md text-label-md text-deep-teal tracking-[0.2em] uppercase">Orange Kite Dispatch &amp; Perspectives</span>
+</div>
+<h1 class="font-display-hero text-headline-lg lg:text-display-hero text-on-surface tracking-tight">
+        Insights<span class="text-signature-orange">.</span>
+</h1>
+<p class="font-subheading text-subheading text-charcoal-muted leading-relaxed max-w-3xl">
+        Strategic thinking, creative intelligence, and market perspectives. We share the ideas, trends, and methodologies that help our clients play to lead.
+      </p>
+<!-- Credibility Bar -->
+<div class="flex flex-wrap items-center gap-y-2 gap-x-6 pt-2 font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">verified</span> Quarterly Research
+        </span>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">psychology_alt</span> No AI Slop
+        </span>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">analytics</span> Real Case Telemetry
+        </span>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">balance</span> Grounded by Stoic Practice
+        </span>
+</div>
+</div>
+<!-- Category Filters & Instant Search -->
+<div class="mt-12 pt-8 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6 border-t-0 bg-surface-container-low p-4 lg:p-3 rounded-xl shadow-sm">
+<!-- Filter Chips -->
+<div class="flex flex-wrap items-center gap-2 overflow-x-auto pb-2 lg:pb-0" id="category-filter-group">
+<button class="filter-btn h-9 px-4 rounded font-label-md text-label-md uppercase tracking-wider transition-all bg-deep-teal text-on-primary shadow-sm" data-category="all" type="button">
+          All Perspectives
+        </button>
+<button class="filter-btn h-9 px-4 rounded font-label-md text-label-md uppercase tracking-wider transition-all bg-canvas-white text-on-surface-variant hover:text-deep-teal shadow-sm" data-category="brand-strategy" type="button">
+          Brand Strategy
+        </button>
+<button class="filter-btn h-9 px-4 rounded font-label-md text-label-md uppercase tracking-wider transition-all bg-canvas-white text-on-surface-variant hover:text-deep-teal shadow-sm" data-category="creative-intelligence" type="button">
+          Creative Intelligence
+        </button>
+<button class="filter-btn h-9 px-4 rounded font-label-md text-label-md uppercase tracking-wider transition-all bg-canvas-white text-on-surface-variant hover:text-deep-teal shadow-sm" data-category="ai-automation" type="button">
+          AI &amp; Automation
+        </button>
+<button class="filter-btn h-9 px-4 rounded font-label-md text-label-md uppercase tracking-wider transition-all bg-canvas-white text-on-surface-variant hover:text-deep-teal shadow-sm" data-category="ecommerce-growth" type="button">
+          E-Commerce Growth
+        </button>
+<button class="filter-btn h-9 px-4 rounded font-label-md text-label-md uppercase tracking-wider transition-all bg-canvas-white text-on-surface-variant hover:text-deep-teal shadow-sm" data-category="market-perspectives" type="button">
+          Market Perspectives
+        </button>
+</div>
+<!-- Live Search Input -->
+<div class="relative w-full lg:w-80 min-w-0">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[18px] text-charcoal-muted pointer-events-none">search</span>
+<input class="w-full h-11 pl-10 pr-4 bg-canvas-white rounded font-body-sm text-body-sm text-on-surface placeholder:text-outline shadow-sm focus:outline-none focus:bg-canvas-white transition-all" id="perspective-search" placeholder="Search 40+ strategic essays..." type="text"/>
+</div>
+</div>
+</section>
+<!-- SECTION 2: HERO FEATURED ESSAY (Lead Editorial Banner) -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-8">
+<article class="relative bg-canvas-white rounded-xl shadow-xl overflow-hidden group">
+<div class="grid grid-cols-1 lg:grid-cols-12 items-stretch min-h-[520px]">
+<!-- Editorial Content Column -->
+<div class="lg:col-span-7 p-8 lg:p-14 flex flex-col justify-between space-y-8 z-10">
+<div class="space-y-6">
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center px-3 py-1 rounded bg-deep-teal-soft text-deep-teal font-label-md text-label-md uppercase tracking-wider">
+                Creative Intelligence &amp; AI
+              </span>
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">Lead Essay</span>
+</div>
+<p class="font-body-sm text-body-sm text-charcoal-muted">
+              By <span class="font-semibold text-on-surface">Bilal Haider</span>, Co-Founder &amp; Head of Strategy • June 12, 2026 • 8 min read
+            </p>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-on-surface leading-tight transition-colors group-hover:text-deep-teal">
+              The Death of the Generic Agency: Why Creative Intelligence Outweighs Brute Output in the LLM Era
+            </h2>
+<p class="font-body-lg text-body-lg text-charcoal-muted leading-relaxed">
+              As algorithmic tools commoditize basic production, agencies competing purely on volume are entering a race to the bottom. Sustainable advantage belongs to studios that master the convergence of sharp category positioning, bespoke AI pipelines, and calm editorial craft.
+            </p>
+<!-- Key Takeaways Tags -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1.5 bg-surface-container rounded font-label-sm text-label-sm text-charcoal-body"># Algorithmic Commoditization</span>
+<span class="px-3 py-1.5 bg-surface-container rounded font-label-sm text-label-sm text-charcoal-body"># Asymmetric Leverage</span>
+<span class="px-3 py-1.5 bg-surface-container rounded font-label-sm text-label-sm text-charcoal-body"># Category Hegemony</span>
+</div>
+</div>
+<div class="pt-4 flex flex-wrap items-center gap-6">
+<a class="inline-flex items-center gap-3 px-8 py-3.5 rounded bg-signature-orange text-on-secondary font-label-md text-label-md tracking-wider uppercase shadow-md hover:bg-signature-orange-hover hover:text-on-secondary transition-all transform hover:-translate-y-0.5" href="#">
+<span>Read Complete Perspective</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-signature-orange">bookmark</span> Save for Later
+            </span>
+</div>
+</div>
+<!-- Visual Column with Asymmetric Editorial Composition -->
+<div class="lg:col-span-5 relative bg-sand-beige-light overflow-hidden flex flex-col justify-end min-h-[360px] lg:min-h-full">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial overhead photography of an architect's calm minimalist study desk in warm afternoon light. Architectural blueprints, heavy linen design publications, sleek slate notebook, and a brushed bronze fountain pen are laid out with geometric precision. Subtle warm sand and muted deep teal shadows frame the composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcwk7Rhf1CYUh2Y1O-81UmQhXFPso8MWZGvYHm5zOtAapX7eBAaj5uYotPVYjqPfIXLdUCXx91Y30sGnMKCfQwZYGiwvV2dUSKlzeurY82ZwmKaCIiGP1BJbdqBmixwI6cjCnzuYiwBdJgg1R7_pVDW1DbaGoRBRd6fWkiiQi-9pG3kPtytkmKuFk-uYXOeu_gYzifodQ2-d74_0jUP298lpRh-hpyuQvy5Jv2iJ4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-charcoal-body/75 via-charcoal-body/20 to-transparent"></div>
+<!-- Restrained Kite Geometry Badge Overlay -->
+<div class="relative z-10 p-8 text-canvas-white space-y-2">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-deep-teal text-on-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[14px]">auto_stories</span> Volume 04 • Executive Dispatch
+            </div>
+<p class="font-headline-sm text-headline-sm text-canvas-white font-serif">
+              "Tactical competence is no substitute for architectural clarity."
+            </p>
+</div>
+</div>
+</div>
+</article>
+</section>
+<!-- SECTION 3: CURATED EDITORIAL GRID -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-12 lg:py-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<span class="font-label-md text-label-md text-deep-teal tracking-widest uppercase block mb-2">Curated Telemetry</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Selected Strategic Archives</h3>
+</div>
+<p class="font-body-sm text-body-sm text-charcoal-muted max-w-md">
+        Field analyses from active enterprise retainers across Lahore, Dubai, Riyadh, and London.
+      </p>
+</div>
+<!-- 3-Column Editorial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="perspectives-grid">
+<!-- Card 1: Brand Strategy -->
+<article class="perspective-card flex flex-col bg-canvas-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group" data-category="brand-strategy">
+<div class="relative h-56 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Monochrome minimalist architectural facade in natural warm desert sunlight with stark structural shadow play, conveying quiet stoic authority, sharp clean modern corners and deep space in neutral sand tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUMDAjmqi9erSqiPGijOsEHkfx6Rn9o25lHqQrgM75zTGq3EilPk0gcxPBquK25y_caPNTBIcFIZWuTO3xx_psP80GQoqVddf5Aspgl2bCayJZxXwqkZ_h1vm4oTlyDfEgbTsmJscElekh9llHoUyABKaPUlyU2e0_WrpWoKkYkLMLhROgXPZMAxnuer1qet8jE3AjaeMZexrt_4BLXpVLLKWSpTCmQNniAyUUkPI"/>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded bg-canvas-white text-deep-teal font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+              Brand Strategy
+            </span>
+</div>
+<div class="absolute bottom-4 right-4 bg-charcoal-body/80 backdrop-blur-sm text-canvas-white px-2.5 py-1 rounded font-label-sm text-label-sm">
+            6 min read
+          </div>
+</div>
+<div class="p-7 flex flex-col justify-between flex-grow space-y-5">
+<div class="space-y-3">
+<div class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+              May 28, 2026 • Architectural Positioning
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-snug group-hover:text-deep-teal transition-colors">
+              The Discipline of Restraint: Why Silent Brands Often Win the Loudest Markets
+            </h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed line-clamp-3">
+              Excessive messaging signals desperation. How stoic brand architecture and strategic negative space create authoritative gravity across GCC and European export channels.
+            </p>
+</div>
+<div class="pt-4 border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-sand-beige text-charcoal-body font-label-md text-label-md flex items-center justify-center font-bold">
+                TK
+              </div>
+<span class="font-body-sm text-body-sm text-charcoal-body font-medium">Taimur Khan, Design Director</span>
+</div>
+<a class="inline-flex items-center text-signature-orange group-hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2: E-Commerce Growth -->
+<article class="perspective-card flex flex-col bg-canvas-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group" data-category="ecommerce-growth">
+<div class="relative h-56 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Abstract sleek micro-architecture visualization featuring glowing dark turquoise speed telemetry charts, subtle clean wireframes of mobile checkouts, deep teal and charcoal glass surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhx7tPOd0T2BeYEBV4xH21l5nQT_jI1Erc0GMaJyd9yZ_0uZyvongieucloFG3vk1scz9zM4C8Nw7cx57gyy5wOb8Dmj3a0dM5bB2pqCjOw2d6mxsOhJjtPokisrORTCmDFjtJyTUkSBYaSnlTegUCOnMlUNV0Y9ZT4GDwlEy27rq7c568QIAdXj5StXsfPZXLtDGKbrvWuTGxylDLhlZMxBZ9uW_p5NaJfnRjGPc"/>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded bg-canvas-white text-deep-teal font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+              E-Commerce Growth
+            </span>
+</div>
+<div class="absolute bottom-4 right-4 bg-charcoal-body/80 backdrop-blur-sm text-canvas-white px-2.5 py-1 rounded font-label-sm text-label-sm">
+            11 min read
+          </div>
+</div>
+<div class="p-7 flex flex-col justify-between flex-grow space-y-5">
+<div class="space-y-3">
+<div class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+              May 14, 2026 • Infrastructure
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-snug group-hover:text-deep-teal transition-colors">
+              Sub-1.2s Flagships: The Direct Correlation Between Architectural Speed and Average Order Value
+            </h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed line-clamp-3">
+              Dissecting how headless Shopify architectures engineered with surgical precision eliminated cart abandonment bottlenecks for our retail clients.
+            </p>
+</div>
+<div class="pt-4 border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-sand-beige text-charcoal-body font-label-md text-label-md flex items-center justify-center font-bold">
+                SM
+              </div>
+<span class="font-body-sm text-body-sm text-charcoal-body font-medium">Saad Malik, Tech Lead</span>
+</div>
+<a class="inline-flex items-center text-signature-orange group-hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3: AI & Automation -->
+<article class="perspective-card flex flex-col bg-canvas-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group" data-category="ai-automation">
+<div class="relative h-56 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Editorial visual of an intricate high-precision algorithmic matrix etched on translucent dark glass. Clean glowing amber data nodes, dark forest green backdrop, conveying strict cybernetic governance and private context bounding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcjtjjly9wxzlC83ViLKQfGF0cr_Yy8m5n3UIfy88vyIqwgmpoK7W96Gv8eWmkDPW6LKwr-aW40tSGycxOMIu036DvkB0kIcn3CMWnMKpa6IhCkTJVJR7_11ygqk6LJL1oTb2r4bg2RBVPVE7oPj9LmW2c5wTjmpbx31DP-kriJaGJk_PmR8H4oNgo5D1AxyQUuO6CHvKOqKoW4sIRTON2W3KtOXKyMZWLUgimyiU"/>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded bg-canvas-white text-deep-teal font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+              AI &amp; Automation
+            </span>
+</div>
+<div class="absolute bottom-4 right-4 bg-charcoal-body/80 backdrop-blur-sm text-canvas-white px-2.5 py-1 rounded font-label-sm text-label-sm">
+            7 min read
+          </div>
+</div>
+<div class="p-7 flex flex-col justify-between flex-grow space-y-5">
+<div class="space-y-3">
+<div class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+              April 30, 2026 • Enterprise Systems
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-snug group-hover:text-deep-teal transition-colors">
+              Architecting Private Context: Deploying Bespoke Virtual Assistants Without Hallucination Risk
+            </h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed line-clamp-3">
+              A technical and operational guide on bounding LLMs with proprietary enterprise knowledge bases, CRM automation, and strict deterministic fallback gates.
+            </p>
+</div>
+<div class="pt-4 border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-sand-beige text-charcoal-body font-label-md text-label-md flex items-center justify-center font-bold">
+                AT
+              </div>
+<span class="font-body-sm text-body-sm text-charcoal-body font-medium">Ayesha Tariq, AI Systems Engineer</span>
+</div>
+<a class="inline-flex items-center text-signature-orange group-hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 4: Market Perspectives -->
+<article class="perspective-card flex flex-col bg-canvas-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group" data-category="market-perspectives">
+<div class="relative h-56 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern precision manufacturing facility with stainless steel citrus processing and engineering components in Punjab Pakistan, captured with warm editorial sunlight, balanced geometry, and professional documentary styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqeHwXxVJP9WpDncLq08_IqMxfiA07BgZx77cAqlyoPdB9yOfsKsYHpL_i-jgyNNO_ZePyTzahFJdid4A-yKBHzRz6D78AMsvr8VBGpxvtep-95KiV2c8Hlir1k-bil-1uobdOkFxD8pn5k8DenfdE6MhdAhkdYt4anpHwl9kV4W2Ujv7lCvXhGhsUFwDLmah7Iiu2h4FH4cpvyIS52T93YkoInyskMfyBXrDotC8"/>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded bg-canvas-white text-deep-teal font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+              Market Perspectives
+            </span>
+</div>
+<div class="absolute bottom-4 right-4 bg-charcoal-body/80 backdrop-blur-sm text-canvas-white px-2.5 py-1 rounded font-label-sm text-label-sm">
+            9 min read
+          </div>
+</div>
+<div class="p-7 flex flex-col justify-between flex-grow space-y-5">
+<div class="space-y-3">
+<div class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+              April 19, 2026 • Regional Economics
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-snug group-hover:text-deep-teal transition-colors">
+              From Sargodha to Global Gateways: What Punjab’s Industrial Export Boom Teaches Us About Modern Positioning
+            </h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed line-clamp-3">
+              Why world-class engineering firms fail in global tenders due to 2005-era branding—and the exact playbook we used to unlock 14 tier-one foreign markets.
+            </p>
+</div>
+<div class="pt-4 border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-sand-beige text-charcoal-body font-label-md text-label-md flex items-center justify-center font-bold">
+                BH
+              </div>
+<span class="font-body-sm text-body-sm text-charcoal-body font-medium">Bilal Haider, Strategy</span>
+</div>
+<a class="inline-flex items-center text-signature-orange group-hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 5: Brand Strategy -->
+<article class="perspective-card flex flex-col bg-canvas-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group" data-category="brand-strategy">
+<div class="relative h-56 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Editorial still life of a quiet executive desk with high-grade stationery, a fountain pen, and structured calendar ledger in muted morning light, expressing deliberate order, calm focus, and structured boundaries." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2E_SoLsWW4aIJFtLXLDzF0lpaJziDMppxZfLO7LJIYxbj9LWqghCsDYXLktG00d-SPBp0WA_qo1HMN27qCzm8jn9qNND88Bk4xFnaMlYfMmziOVMIGLaKicVDuuFlcFwLbgku3kG87Qw2_a86dKVpBnsjdzEej59ATYNKu3hFD_HBRw7Ysy6A4pH0cCtYjhoKJxFt5p9zgwraDIu-P202278CFBe1Hq2D1LUPrfk"/>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded bg-canvas-white text-deep-teal font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+              Brand Strategy
+            </span>
+</div>
+<div class="absolute bottom-4 right-4 bg-charcoal-body/80 backdrop-blur-sm text-canvas-white px-2.5 py-1 rounded font-label-sm text-label-sm">
+            5 min read
+          </div>
+</div>
+<div class="p-7 flex flex-col justify-between flex-grow space-y-5">
+<div class="space-y-3">
+<div class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+              March 29, 2026 • Studio Operations
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-snug group-hover:text-deep-teal transition-colors">
+              Stop Negotiating Scope in Slack: The Architectural Framework of Composed Retainers
+            </h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed line-clamp-3">
+              Chaos is a choice. How defined boundaries, consolidated feedback channels, and single points of contact protect both agency velocity and executive sanity.
+            </p>
+</div>
+<div class="pt-4 border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-sand-beige text-charcoal-body font-label-md text-label-md flex items-center justify-center font-bold">
+                HS
+              </div>
+<span class="font-body-sm text-body-sm text-charcoal-body font-medium">Hamza Sheikh, Client Partner</span>
+</div>
+<a class="inline-flex items-center text-signature-orange group-hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 6: Creative Intelligence -->
+<article class="perspective-card flex flex-col bg-canvas-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group" data-category="creative-intelligence">
+<div class="relative h-56 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Clean kinetic motion capture sequence of abstract sculptural typography suspended in calm ambient space, crisp warm lighting with orange accents against a soft deep teal canvas, elegant and balanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgZQYy4qgOrEpuuLarTF7hqLjFU8R2DER6kpTC1hlg5n87JWVb7H0kqPjSefIfTWEo5dCP-b8QvvDRZvN7ZJFtWGtZ0pwr02ScPJL3EyhsUL5qnSawqpggJ2fhw2nyOa2dNipwFtRE7hZ7kgYAbi-_E-T1R-5dTkK5ABDz8S0EkOJg2osuYk6P-QYrnFMj2S5wBkpmp2ZRcoxVtMI42z6r6Z3ohhpjo1d4CFW3Z8w"/>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded bg-canvas-white text-deep-teal font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+              Creative Intelligence
+            </span>
+</div>
+<div class="absolute bottom-4 right-4 bg-charcoal-body/80 backdrop-blur-sm text-canvas-white px-2.5 py-1 rounded font-label-sm text-label-sm">
+            8 min read
+          </div>
+</div>
+<div class="p-7 flex flex-col justify-between flex-grow space-y-5">
+<div class="space-y-3">
+<div class="font-label-sm text-label-sm text-charcoal-muted uppercase tracking-wider">
+              March 11, 2026 • UX &amp; Kinetic Design
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-snug group-hover:text-deep-teal transition-colors">
+              Motion as Hierarchy: Kinetic Typography and Micro-Interactions That Actually Drive Conversion
+            </h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed line-clamp-3">
+              Motion should clarify intent, not show off After Effects presets. An analysis of kinetic principles that anchor user attention on high-intent conversion actions.
+            </p>
+</div>
+<div class="pt-4 border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-sand-beige text-charcoal-body font-label-md text-label-md flex items-center justify-center font-bold">
+                ZN
+              </div>
+<span class="font-body-sm text-body-sm text-charcoal-body font-medium">Zainab Noor, Motion Director</span>
+</div>
+<a class="inline-flex items-center text-signature-orange group-hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- SECTION 4: THE OKS QUARTERLY EXECUTIVE DISPATCH (Newsletter Intake) -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-10">
+<div class="bg-deep-teal rounded-2xl p-8 lg:p-14 text-on-primary shadow-xl relative overflow-hidden">
+<!-- Background Graphic Facet Accents -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 bg-deep-teal-dark rounded-full opacity-40 blur-3xl pointer-events-none"></div>
+<div class="absolute right-12 top-10 w-24 h-24 bg-signature-orange opacity-10 rounded-full blur-xl pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-6 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-deep-teal-dark text-on-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px] text-signature-orange">mail</span>
+<span>OKS Intelligence Intake</span>
+</div>
+<h3 class="font-headline-lg text-headline-md lg:text-headline-lg font-serif leading-tight">
+            Get the unfiltered playbook delivered quarterly.
+          </h3>
+<p class="font-body-lg text-body-md text-deep-teal-soft leading-relaxed max-w-lg">
+            No weekly spam. No generic marketing fluff. Every quarter, we compile our confidential benchmarks on brand growth, AI automation pipelines, and international market positioning into an executive briefing.
+          </p>
+<div class="pt-2 flex items-center gap-3 font-label-sm text-label-sm text-deep-teal-soft/80">
+<span class="material-symbols-outlined text-[16px] text-signature-orange">shield</span>
+<span>Strict privacy. 1,400+ subscribed executives from Lahore, Dubai, London, and Singapore.</span>
+</div>
+</div>
+<div class="lg:col-span-6 bg-canvas-white text-on-surface p-6 sm:p-8 rounded-xl shadow-2xl">
+<form class="space-y-4" onsubmit="event.preventDefault(); alert('Subscribed to the OKS Quarterly Dispatch.');">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted">Work Email Address</label>
+<input class="w-full h-12 px-4 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-canvas-white shadow-sm" placeholder="bilal@enterprise.pk" required="" type="email"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted">I am a:</label>
+<div class="relative">
+<select class="w-full h-12 px-4 pr-10 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-canvas-white shadow-sm appearance-none">
+<option>Founder / CEO</option>
+<option>Chief Marketing Officer (CMO)</option>
+<option>Creative / Design Director</option>
+<option>E-Commerce Operator</option>
+<option>Investor / Managing Partner</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-charcoal-muted pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<button class="w-full h-12 mt-2 rounded bg-signature-orange text-on-secondary font-label-md text-label-md uppercase tracking-wider shadow-md hover:bg-signature-orange-hover hover:text-on-secondary transition-all flex items-center justify-center gap-2" type="submit">
+<span>Subscribe to Dispatch</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<p class="font-label-sm text-label-sm text-center text-charcoal-muted">
+              Quarterly schedule. One-click instant unsubscribe anytime.
+            </p>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: INDEPENDENT STRATEGIC AUDIT CALLOUT -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-10">
+<div class="bg-sand-beige-light rounded-xl p-8 lg:p-12 shadow-sm flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+<div class="space-y-3 max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-sand-beige text-charcoal-body font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[15px] text-signature-orange">switch_account</span>
+<span>Paid Entry Diagnostic</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">
+          Looking for immediate clarity on your brand and digital stack?
+        </h4>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+          Our 360° Brand Growth Audit inspects brand positioning, web UX, search discoverability, and automated workflows. Concludes with an actionable 90-day execution roadmap.
+        </p>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full lg:w-auto flex-shrink-0">
+<a class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded bg-deep-teal text-on-primary font-label-md text-label-md uppercase tracking-wider shadow-md hover:bg-deep-teal-dark hover:text-on-primary transition-all" href="#">
+<span>Book Brand Growth Audit (PKR 120,000 / $750)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SECTION 6: CLOSING CTA BANNER -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-8 pb-20">
+<div class="bg-surface-container rounded-2xl p-10 lg:p-16 text-center space-y-6 shadow-sm">
+<span class="font-label-md text-label-md text-deep-teal tracking-widest uppercase block">
+        Category Leadership Awaits
+      </span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-on-surface max-w-2xl mx-auto leading-tight">
+        Enjoyed these perspectives? Let’s find your edge.
+      </h2>
+<p class="font-body-lg text-body-lg text-charcoal-muted max-w-xl mx-auto">
+        Join leading regional manufacturers, global SaaS platforms, and retail titans built on calm creative strategy.
+      </p>
+<div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+<a class="inline-flex items-center justify-center px-8 py-4 rounded bg-signature-orange text-on-secondary font-label-md text-label-md uppercase tracking-wider shadow-md hover:bg-signature-orange-hover hover:text-on-secondary transition-all transform hover:-translate-y-0.5" href="#">
+          Start a Project
+        </a>
+<a class="inline-flex items-center justify-center px-8 py-4 rounded bg-canvas-white text-on-surface font-label-md text-label-md uppercase tracking-wider shadow-sm hover:bg-surface-container-low transition-all" href="#">
+          Explore All Packages
+        </a>
+</div>
+<div class="pt-6 font-label-sm text-label-sm text-charcoal-muted tracking-wider uppercase flex items-center justify-center gap-3">
+<span>Lahore Studio HQ</span>
+<span class="text-outline-variant">•</span>
+<span>Standard NDA Included</span>
+<span class="text-outline-variant">•</span>
+<span>Direct Partner Oversight</span>
+</div>
+</div>
+</section>
+<!-- Interactive Filter & Live Search Script -->
+<script>
+    (function() {
+      const searchInput = document.getElementById('perspective-search');
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.perspective-card');
+      let currentCategory = 'all';
+
+      function applyFilters() {
+        const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+
+        cards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          const title = card.querySelector('h4')?.textContent.toLowerCase() || '';
+          const excerpt = card.querySelector('p')?.textContent.toLowerCase() || '';
+          const author = card.querySelector('.font-medium')?.textContent.toLowerCase() || '';
+
+          const matchesCategory = (currentCategory === 'all' || category === currentCategory);
+          const matchesQuery = query === '' || title.includes(query) || excerpt.includes(query) || author.includes(query);
+
+          if (matchesCategory && matchesQuery) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', function() {
+          // Reset styles
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-deep-teal', 'text-on-primary');
+            b.classList.add('bg-canvas-white', 'text-on-surface-variant');
+          });
+
+          // Activate clicked
+          this.classList.remove('bg-canvas-white', 'text-on-surface-variant');
+          this.classList.add('bg-deep-teal', 'text-on-primary');
+
+          currentCategory = this.getAttribute('data-category');
+          applyFilters();
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-sand-beige-light shadow-[0_-1px_12px_rgba(44,44,44,0.03)]"><div class="max-w-7xl mx-auto px-6 lg:px-12 pt-20 pb-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16"><div class="lg:col-span-4 flex flex-col justify-between space-y-6"><div class="space-y-4"><div class="flex items-center gap-3"><img alt="Orange Kite Studio Brand Mark" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1URBz33YUnZyJrX9DX6-YOWJ2dzMXfBxtUrpPn5wDbb9WRsonmaCwiLYkaPUfPgkhufd85pzTA2PXGfgPbYVJSMAVNQEgNWKNspX02Ff3Dvp8htN1AZzKqCCRVdvGJ569sibeV17ogDXLwdHztFqY5YMmphuR6hWIaPUj-GyX9qyum0jtUIkAQxYUj1-DrnlOERVJe81ypGZFQ47Cdv7f4ih2O0fTOPDW8DEiTx9Zhi"/><span class="font-label-lg text-label-lg tracking-[0.22em] uppercase text-on-surface">Orange Kite Studio</span></div><p class="font-headline-sm text-headline-sm text-primary max-w-sm leading-snug">Play to Lead. Creative intelligence for market leaders.</p><p class="font-body-sm text-body-sm text-charcoal-muted max-w-sm">Refined brand architecture, dynamic motion, and strategic digital experiences engineered for category authority.</p></div><div class="space-y-1.5 pt-2"><span class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted block">Studio Presence</span><p class="font-body-sm text-body-sm text-on-surface font-medium">Lahore, Pakistan • Sargodha Roots • Global Reach</p></div></div><div class="lg:col-span-2 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Navigation</p><ul class="space-y-2.5"><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="home" href="#">Home</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="work" href="#">Work</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Services</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="packages" href="#">Packages</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-primary font-semibold hover:text-signature-orange transition-colors" data-path="insights" href="#">Insights</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="about" href="#">About</a></li></ul></div><div class="lg:col-span-3 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Services</p><ul class="grid grid-cols-1 gap-2.5"><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Brand Strategy</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Social Media</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">SEO</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Video</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">2D Animation</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Web Design</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">AI Solutions</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">E-Commerce</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Brand Management</a></li></ul></div><div class="lg:col-span-3 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Editorial Dispatch</p><p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Receive quarterly strategic briefings on design intellect, regional consumer psychology, and market advantage.</p><form class="space-y-3 pt-1"><div class="relative"><input class="w-full h-12 px-4 rounded-lg bg-canvas-white font-body-sm text-body-sm text-on-surface placeholder:text-outline-variant shadow-[0_1px_4px_rgba(44,44,44,0.04)] focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="executive@enterprise.com" type="email"/></div><button class="w-full h-11 px-5 rounded-lg bg-deep-teal text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-deep-teal-dark hover:text-on-primary transition-all flex items-center justify-center gap-2" type="button">Subscribe</button></form></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-charcoal-muted"><p class="">© 2025 Orange Kite Studio. All rights reserved.</p><div class="flex items-center gap-6 font-label-sm text-label-sm tracking-wider uppercase"><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Service</a><a class="hover:text-on-surface transition-colors" href="#">Lahore Studio</a></div></div></div></footer>
+</body></html>

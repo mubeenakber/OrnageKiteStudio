@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#006a63","surface":"#fcf9f8","signature-orange":"#E67E22","signature-orange-tint":"#FDF2E9","on-secondary-fixed-variant":"#713700","on-primary":"#ffffff","on-tertiary-container":"#f5e8d7","on-tertiary-fixed-variant":"#4d4639","outline-variant":"#bdc9c6","surface-dim":"#dcd9d9","deep-teal-soft":"#E6F2F0","secondary-fixed":"#ffdcc5","on-tertiary":"#ffffff","on-error-container":"#93000a","error-container":"#ffdad6","inverse-on-surface":"#f3f0f0","primary-fixed":"#9cf2e8","secondary":"#944a00","on-error":"#ffffff","background":"#fcf9f8","surface-container-lowest":"#ffffff","surface-container":"#f0eded","on-surface-variant":"#3e4947","secondary-container":"#fc8f34","canvas-white":"#FFFFFF","inverse-primary":"#80d5cb","primary":"#005c55","secondary-fixed-dim":"#ffb783","signature-orange-hover":"#CF6D17","surface-container-highest":"#e4e2e1","error":"#ba1a1a","charcoal-body":"#2C2C2C","inverse-surface":"#303030","surface-container-low":"#f6f3f2","surface-bright":"#fcf9f8","tertiary-fixed-dim":"#d0c5b5","on-primary-container":"#a3faef","sand-beige-light":"#F7F4EE","deep-teal-dark":"#0A4E49","on-surface":"#1b1c1c","tertiary-fixed":"#ede1d0","tertiary-container":"#71685a","on-secondary-container":"#663100","primary-container":"#0f766e","on-secondary":"#ffffff","on-tertiary-fixed":"#201b10","on-primary-fixed-variant":"#00504a","surface-container-high":"#eae7e7","on-primary-fixed":"#00201d","on-secondary-fixed":"#301400","primary-fixed-dim":"#80d5cb","outline":"#6e7977","deep-teal":"#0F766E","surface-variant":"#e4e2e1","on-background":"#1b1c1c","sand-beige":"#E8DCCB","charcoal-muted":"#545454","tertiary":"#585043"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter-tablet":"1.25rem","space-sm":"0.5rem","space-3xl":"6.5rem","space-lg":"1.5rem","margin":"4rem","margin-tablet":"2rem","space-2xl":"4rem","gutter":"1.5rem","margin-mobile":"1.25rem","space-md":"1rem","gutter-mobile":"1rem","space-xl":"2.5rem","space-xs":"0.25rem"},fontFamily:{"display-hero-mobile":["Playfair Display"],"body-lg":["Inter"],"headline-lg":["Playfair Display"],"subheading":["Inter"],"headline-sm":["Inter"],"headline-md":["Playfair Display"],"display-hero":["Playfair Display"],"headline-md-mobile":["Playfair Display"],"headline-lg-mobile":["Playfair Display"],"label-lg":["Inter"],"label-sm":["Inter"],"label-md":["Inter"],"body-sm":["Inter"],"body-md":["Inter"]},fontSize:{"display-hero-mobile":["2.75rem",{"lineHeight":"1.15","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["1.125rem",{"lineHeight":"1.65","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["3rem",{"lineHeight":"1.15","letterSpacing":"-0.02em","fontWeight":"600"}],"subheading":["1.125rem",{"lineHeight":"1.45","letterSpacing":"-0.005em","fontWeight":"500"}],"headline-sm":["1.375rem",{"lineHeight":"1.35","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["2.25rem",{"lineHeight":"1.25","letterSpacing":"-0.015em","fontWeight":"600"}],"display-hero":["4.5rem",{"lineHeight":"1.08","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-md-mobile":["1.75rem",{"lineHeight":"1.25","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg-mobile":["2rem",{"lineHeight":"1.2","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"600"}],"label-sm":["0.6875rem",{"lineHeight":"1.2","letterSpacing":"0.04em","fontWeight":"500"}],"label-md":["0.75rem",{"lineHeight":"1.2","letterSpacing":"0.08em","fontWeight":"600"}],"body-sm":["0.875rem",{"lineHeight":"1.5","letterSpacing":"0em","fontWeight":"400"}],"body-md":["1rem",{"lineHeight":"1.6","letterSpacing":"0em","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="flex items-center gap-3.5 group" data-path="home" href="#"><img alt="Orange Kite Studio Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1URBz33YUnZyJrX9DX6-YOWJ2dzMXfBxtUrpPn5wDbb9WRsonmaCwiLYkaPUfPgkhufd85pzTA2PXGfgPbYVJSMAVNQEgNWKNspX02Ff3Dvp8htN1AZzKqCCRVdvGJ569sibeV17ogDXLwdHztFqY5YMmphuR6hWIaPUj-GyX9qyum0jtUIkAQxYUj1-DrnlOERVJe81ypGZFQ47Cdv7f4ih2O0fTOPDW8DEiTx9Zhi"/><span class="font-label-lg text-label-lg tracking-[0.2em] uppercase text-on-surface group-hover:text-primary transition-colors">Orange Kite Studio</span></a><nav class="hidden lg:flex items-center gap-9" data-active-classes="text-primary font-semibold"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="work" href="#">Work</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="services" href="#">Services</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="packages" href="#">Packages</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="insights" href="#">Insights</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="about" href="#">About</a></nav><div class="flex items-center gap-5"><a class="inline-flex items-center justify-center px-6 py-2.5 rounded-lg bg-signature-orange text-on-secondary font-label-md text-label-md tracking-wider uppercase shadow-[0_2px_10px_rgba(230,126,34,0.25)] hover:bg-signature-orange-hover hover:text-on-secondary transition-all transform hover:-translate-y-0.5" data-path="start-a-project" href="#">Start a Project</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Editorial Header & Intro -->
+<section class="relative w-full overflow-hidden bg-sand-beige-light pb-16 pt-10">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="max-w-4xl space-y-6">
+<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-primary text-label-md font-label-md tracking-[0.14em] uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-signature-orange"></span>
+          Structured Onboarding &amp; Qualification
+        </div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+          Start a Project. <span class="italic font-normal text-on-surface">Find Your Edge.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-charcoal-muted max-w-3xl leading-relaxed">
+          A focused 5-minute brief engineered to clarify commercial requirements, recommend the closest-fit engagement architecture, and eliminate back-and-forth ambiguity.
+        </p>
+<!-- Reassurance Strip -->
+<div class="pt-4 flex flex-wrap items-center gap-2.5 sm:gap-3 text-label-sm font-label-sm text-charcoal-body">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-canvas-white shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-signature-orange">timer</span>
+<span>5-Minute Intake</span>
+</div>
+<span class="text-outline-variant hidden sm:inline">•</span>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-canvas-white shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">check_circle</span>
+<span>Clear Scope</span>
+</div>
+<span class="text-outline-variant hidden sm:inline">•</span>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-canvas-white shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">calendar_today</span>
+<span>Defined Timelines</span>
+</div>
+<span class="text-outline-variant hidden sm:inline">•</span>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-canvas-white shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">shield</span>
+<span>Partner Stewardship</span>
+</div>
+<span class="text-outline-variant hidden sm:inline">•</span>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-canvas-white shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-deep-teal">verified_user</span>
+<span>Zero Obligation</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Intake Pathway Navigator -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 -mt-7 w-full z-20">
+<div class="bg-canvas-white p-2 rounded-xl shadow-md flex flex-col sm:flex-row gap-2 max-w-2xl">
+<button class="flex-1 py-3 px-5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 bg-primary text-on-primary shadow-sm" id="tab-finder-btn" onclick="switchPathway('finder')">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Interactive Package Finder</span>
+<span class="text-[10px] tracking-normal px-2 py-0.5 rounded bg-signature-orange text-canvas-white lowercase font-normal">rec</span>
+</button>
+<button class="flex-1 py-3 px-5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 bg-transparent text-charcoal-muted hover:text-on-surface hover:bg-surface-container-low" id="tab-rfp-btn" onclick="switchPathway('rfp')">
+<span class="material-symbols-outlined text-[18px]">description</span>
+<span>Direct Executive RFP / Brief</span>
+</button>
+</div>
+</section>
+<!-- Interactive Section: Package Finder Flow & Projected Summary -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-12 w-full" id="pathway-finder-container">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- Stepper Container (8 Cols) -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Progress Bar Header -->
+<div class="bg-canvas-white p-6 rounded-xl shadow-sm space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-signature-orange font-semibold" id="step-eyebrow">Step 01 of 04</span>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-1" id="step-title-display">Brand Maturity &amp; Primary Objective</h2>
+</div>
+<div class="flex items-center gap-1.5 self-start sm:self-auto">
+<span class="w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-primary text-on-primary" id="badge-step-1">1</span>
+<span class="w-4 h-0.5 bg-surface-container-highest"></span>
+<span class="w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-surface-container text-charcoal-muted" id="badge-step-2">2</span>
+<span class="w-4 h-0.5 bg-surface-container-highest"></span>
+<span class="w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-surface-container text-charcoal-muted" id="badge-step-3">3</span>
+<span class="w-4 h-0.5 bg-surface-container-highest"></span>
+<span class="w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-surface-container text-charcoal-muted" id="badge-step-4">4</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-signature-orange h-full rounded-full transition-all duration-300 w-1/4" id="step-progress-fill"></div>
+</div>
+</div>
+<!-- FORM STEP 1 -->
+<div class="step-panel bg-canvas-white p-6 sm:p-8 rounded-xl shadow-sm space-y-6" id="step-panel-1">
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">What stage is your enterprise currently navigating?</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Select the commercial position that best mirrors your immediate strategic focus.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Stage Option 1 -->
+<label class="cursor-pointer group flex flex-col justify-between p-5 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft transition-all selection-card has-[:checked]:bg-deep-teal-soft has-[:checked]:shadow-sm">
+<div class="flex items-start justify-between gap-3">
+<div class="w-9 h-9 rounded-lg bg-canvas-white flex items-center justify-center text-primary group-hover:text-signature-orange transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+</div>
+<input checked="" class="mt-1 w-4 h-4 text-deep-teal focus:ring-deep-teal accent-deep-teal" name="enterprise_stage" onchange="updateStage(this.value)" type="radio" value="launch"/>
+</div>
+<div class="mt-5 space-y-1.5">
+<h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wide">Launch a New Brand</h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Ideating or unveiling a new entity. Demands architecture, core visual identity, guidelines, and an initial digital flagship.</p>
+</div>
+</label>
+<!-- Stage Option 2 -->
+<label class="cursor-pointer group flex flex-col justify-between p-5 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft transition-all selection-card has-[:checked]:bg-deep-teal-soft has-[:checked]:shadow-sm">
+<div class="flex items-start justify-between gap-3">
+<div class="w-9 h-9 rounded-lg bg-canvas-white flex items-center justify-center text-primary group-hover:text-signature-orange transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+<input class="mt-1 w-4 h-4 text-deep-teal focus:ring-deep-teal accent-deep-teal" name="enterprise_stage" onchange="updateStage(this.value)" type="radio" value="grow"/>
+</div>
+<div class="mt-5 space-y-1.5">
+<h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wide">Grow an Existing Brand</h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Established enterprise seeking sharper market positioning, brand identity refresh, elevated UX/UI, or commercial conversion scale.</p>
+</div>
+</label>
+<!-- Stage Option 3 -->
+<label class="cursor-pointer group flex flex-col justify-between p-5 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft transition-all selection-card has-[:checked]:bg-deep-teal-soft has-[:checked]:shadow-sm">
+<div class="flex items-start justify-between gap-3">
+<div class="w-9 h-9 rounded-lg bg-canvas-white flex items-center justify-center text-primary group-hover:text-signature-orange transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</div>
+<input class="mt-1 w-4 h-4 text-deep-teal focus:ring-deep-teal accent-deep-teal" name="enterprise_stage" onchange="updateStage(this.value)" type="radio" value="outsource"/>
+</div>
+<div class="mt-5 space-y-1.5">
+<h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wide">Fractional Creative Department</h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Dedicated retained team governing brand strategy, social content, video production, digital creative, and AI workflows.</p>
+</div>
+</label>
+<!-- Stage Option 4 -->
+<label class="cursor-pointer group flex flex-col justify-between p-5 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft transition-all selection-card has-[:checked]:bg-deep-teal-soft has-[:checked]:shadow-sm">
+<div class="flex items-start justify-between gap-3">
+<div class="w-9 h-9 rounded-lg bg-canvas-white flex items-center justify-center text-primary group-hover:text-signature-orange transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">analytics</span>
+</div>
+<input class="mt-1 w-4 h-4 text-deep-teal focus:ring-deep-teal accent-deep-teal" name="enterprise_stage" onchange="updateStage(this.value)" type="radio" value="audit"/>
+</div>
+<div class="mt-5 space-y-1.5">
+<h4 class="font-label-lg text-label-lg text-primary uppercase tracking-wide">Audit &amp; Strategic Diagnosis</h4>
+<p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Independent diagnostic evaluation of current branding, web conversion, SEO footprint, and market friction points before executing.</p>
+</div>
+</label>
+</div>
+<!-- Bottom Nav Step 1 -->
+<div class="pt-6 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-charcoal-muted">Estimated completion: 3 mins remaining</span>
+<button class="px-6 py-3 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 shadow-sm transition-all" onclick="goToStep(2)" type="button">
+<span>Next: Select Disciplines</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- FORM STEP 2 -->
+<div class="step-panel bg-canvas-white p-6 sm:p-8 rounded-xl shadow-sm space-y-6 hidden" id="step-panel-2">
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Which core disciplines do you require?</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Select all capabilities necessary to realize your objectives. Our team integrates across functional lines.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+<!-- Discipline item 1 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">architecture</span>
+<input checked="" class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="Brand Strategy &amp; Identity"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Brand Strategy &amp; Identity</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Positioning, naming, identity systems</p>
+</div>
+</label>
+<!-- Discipline item 2 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">laptop_mac</span>
+<input checked="" class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="Web Flagship Design &amp; Dev"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Website Design &amp; Dev</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">High-performance custom architecture</p>
+</div>
+</label>
+<!-- Discipline item 3 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">storefront</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="E-Commerce Solutions"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">E-Commerce Stores</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Shopify, Headless, conversion-led</p>
+</div>
+</label>
+<!-- Discipline item 4 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">smart_toy</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="AI Virtual Assistants &amp; Automation"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">AI Solutions &amp; Agents</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Intelligent client support &amp; workflows</p>
+</div>
+</label>
+<!-- Discipline item 5 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">videocam</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="Video Production &amp; Film"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Video &amp; Brand Films</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Cinematic brand stories &amp; commercials</p>
+</div>
+</label>
+<!-- Discipline item 6 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">motion_photos_on</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="2D Animation &amp; Motion Design"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">2D Motion &amp; Animation</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Kinetic typography, visual identity</p>
+</div>
+</label>
+<!-- Discipline item 7 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">query_stats</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="SEO &amp; Technical Search"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">SEO &amp; Search Authority</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Authority-building and technical index</p>
+</div>
+</label>
+<!-- Discipline item 8 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">campaign</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="Social Media &amp; Editorial Content"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Social Media Creative</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Daily editorial stewardship &amp; channels</p>
+</div>
+</label>
+<!-- Discipline item 9 -->
+<label class="discipline-pill cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between h-32 transition-all has-[:checked]:bg-deep-teal-soft">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[22px]">verified</span>
+<input class="w-4 h-4 rounded text-deep-teal accent-deep-teal" onchange="toggleDiscipline(this)" type="checkbox" value="Fractional Brand Management"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Ongoing Brand Retainer</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]">Holistic, monthly integrated delivery</p>
+</div>
+</label>
+</div>
+<!-- Bottom Nav Step 2 -->
+<div class="pt-6 flex items-center justify-between">
+<button class="px-5 py-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-charcoal-body font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 transition-all" onclick="goToStep(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Back</span>
+</button>
+<button class="px-6 py-3 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 shadow-sm transition-all" onclick="goToStep(3)" type="button">
+<span>Next: Timeline &amp; Budget</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- FORM STEP 3 -->
+<div class="step-panel bg-canvas-white p-6 sm:p-8 rounded-xl shadow-sm space-y-8 hidden" id="step-panel-3">
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Timeline &amp; Investment Parameters</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Clarity regarding schedule and budget brackets allows us to shape the exact caliber and resourcing of the team.</p>
+</div>
+<!-- Timeline Selection -->
+<div class="space-y-3">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary block">Anticipated Horizon</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between text-left transition-all has-[:checked]:bg-deep-teal-soft">
+<input checked="" class="self-end w-4 h-4 text-deep-teal accent-deep-teal" name="project_timeline" onchange="updateTimeline(this.value)" type="radio" value="Sprint (3-4 Weeks)"/>
+<div class="mt-2">
+<p class="font-label-md text-label-md text-primary font-semibold">Immediate Sprint</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[13px]">3–4 Weeks execution</p>
+</div>
+</label>
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between text-left transition-all has-[:checked]:bg-deep-teal-soft">
+<input class="self-end w-4 h-4 text-deep-teal accent-deep-teal" name="project_timeline" onchange="updateTimeline(this.value)" type="radio" value="Quarterly (2-3 Months)"/>
+<div class="mt-2">
+<p class="font-label-md text-label-md text-primary font-semibold">Quarterly Initiative</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[13px]">2–3 Months comprehensive</p>
+</div>
+</label>
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between text-left transition-all has-[:checked]:bg-deep-teal-soft">
+<input class="self-end w-4 h-4 text-deep-teal accent-deep-teal" name="project_timeline" onchange="updateTimeline(this.value)" type="radio" value="Retained Annual Horizon"/>
+<div class="mt-2">
+<p class="font-label-md text-label-md text-primary font-semibold">Annual Retainer</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[13px]">Continuous deployment</p>
+</div>
+</label>
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex flex-col justify-between text-left transition-all has-[:checked]:bg-deep-teal-soft">
+<input class="self-end w-4 h-4 text-deep-teal accent-deep-teal" name="project_timeline" onchange="updateTimeline(this.value)" type="radio" value="Flexible Diagnostic"/>
+<div class="mt-2">
+<p class="font-label-md text-label-md text-primary font-semibold">Flexible / Diagnostic</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[13px]">Strategic phase first</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Currency & Investment Bracket -->
+<div class="space-y-4 pt-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary block">Expected Commercial Investment</span>
+<!-- Currency Toggle -->
+<div class="inline-flex items-center bg-surface-container p-1 rounded-lg">
+<button class="px-2.5 py-1 text-label-sm font-label-sm uppercase rounded bg-canvas-white text-primary font-semibold shadow-xs" id="curr-pkr-btn" onclick="toggleCurrency('PKR')" type="button">PKR</button>
+<button class="px-2.5 py-1 text-label-sm font-label-sm uppercase rounded text-charcoal-muted hover:text-on-surface" id="curr-usd-btn" onclick="toggleCurrency('USD')" type="button">USD ($)</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex items-start gap-3.5 transition-all has-[:checked]:bg-deep-teal-soft">
+<input checked="" class="mt-1 w-4 h-4 text-deep-teal accent-deep-teal" name="budget_tier" onchange="updateBudgetTier(this.value)" type="radio" value="tier1"/>
+<div>
+<p class="font-label-md text-label-md text-primary font-semibold">Focused Sprint / Single Capability</p>
+<p class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem] mt-0.5" id="curr-tier-1-txt">PKR 250,000 – PKR 500,000</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px] mt-1">Identity sprint, targeted web landing, or single audit cycle.</p>
+</div>
+</label>
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex items-start gap-3.5 transition-all has-[:checked]:bg-deep-teal-soft">
+<input class="mt-1 w-4 h-4 text-deep-teal accent-deep-teal" name="budget_tier" onchange="updateBudgetTier(this.value)" type="radio" value="tier2"/>
+<div>
+<p class="font-label-md text-label-md text-primary font-semibold">Comprehensive Architecture</p>
+<p class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem] mt-0.5" id="curr-tier-2-txt">PKR 500,000 – PKR 1,200,000</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px] mt-1">Full brand overhaul, high-performance web flagship, motion graphics.</p>
+</div>
+</label>
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex items-start gap-3.5 transition-all has-[:checked]:bg-deep-teal-soft">
+<input class="mt-1 w-4 h-4 text-deep-teal accent-deep-teal" name="budget_tier" onchange="updateBudgetTier(this.value)" type="radio" value="tier3"/>
+<div>
+<p class="font-label-md text-label-md text-primary font-semibold">Retained Partnership (Fractional)</p>
+<p class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem] mt-0.5" id="curr-tier-3-txt">PKR 180,000 – PKR 450,000+ / mo</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px] mt-1">Continuous creative team, video production, daily channels, AI engine.</p>
+</div>
+</label>
+<label class="cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-deep-teal-soft flex items-start gap-3.5 transition-all has-[:checked]:bg-deep-teal-soft">
+<input class="mt-1 w-4 h-4 text-deep-teal accent-deep-teal" name="budget_tier" onchange="updateBudgetTier(this.value)" type="radio" value="tier4"/>
+<div>
+<p class="font-label-md text-label-md text-primary font-semibold">Enterprise &amp; Bespoke Scope</p>
+<p class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem] mt-0.5" id="curr-tier-4-txt">Custom Commercial Scope</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px] mt-1">Multi-market rollout, bespoke software integration, enterprise advisory.</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Bottom Nav Step 3 -->
+<div class="pt-6 flex items-center justify-between">
+<button class="px-5 py-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-charcoal-body font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 transition-all" onclick="goToStep(2)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Back</span>
+</button>
+<button class="px-6 py-3 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 shadow-sm transition-all" onclick="goToStep(4)" type="button">
+<span>Next: Lead Verification</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- FORM STEP 4 -->
+<div class="step-panel bg-canvas-white p-6 sm:p-8 rounded-xl shadow-sm space-y-6 hidden" id="step-panel-4">
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Lead Information &amp; Direct Contact</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">All briefs are reviewed directly by the studio leadership under strict professional non-disclosure.</p>
+</div>
+<form class="space-y-5" id="project-brief-form" onsubmit="handleBriefSubmission(event)">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Your Full Name *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all" id="lead_name" placeholder="e.g. Tariq Mansoor" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Corporate Work Email *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all" id="lead_email" placeholder="tariq@company.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Company / Venture Name *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all" id="lead_company" placeholder="e.g. Apex Industrial" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Website or Social Link</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all" id="lead_website" placeholder="https://..." type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Your Executive Role</label>
+<select class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all" id="lead_role">
+<option value="Founder / CEO">Founder / CEO / Managing Director</option>
+<option value="CMO / Head of Marketing">CMO / Marketing Director</option>
+<option value="Product / Tech Lead">Product / Commercial Director</option>
+<option value="Operations / Procurement">Partner / Executive Committee</option>
+<option value="Other">Other Strategic Stakeholder</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Preferred Mode of Communication</label>
+<select class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all" id="lead_comm">
+<option value="Executive Email">Executive Email (Formal Scope PDF)</option>
+<option value="15-min Scoping Call">Scheduled 15-Minute Technical Call</option>
+<option value="Direct WhatsApp">Direct Executive WhatsApp Briefing</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Brief Project Context &amp; Key Challenges</label>
+<textarea class="w-full p-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-deep-teal/20 focus:bg-canvas-white transition-all resize-y" id="lead_context" placeholder="Summarize your key bottleneck, specific deliverables expected, or references that align with your aesthetic benchmark..." rows="4"></textarea>
+</div>
+<!-- Agreement & Privacy -->
+<div class="flex items-start gap-3 pt-2">
+<input checked="" class="mt-1 w-4 h-4 rounded text-deep-teal accent-deep-teal" id="nda_consent" required="" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-charcoal-muted" for="nda_consent">
+                I understand this submission activates a non-disclosure commitment. Orange Kite Studio will reply within 24 business hours with an architectural scoping assessment.
+              </label>
+</div>
+<!-- Actions Step 4 -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+<button class="w-full sm:w-auto px-5 py-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-charcoal-body font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2 transition-all" onclick="goToStep(3)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Back</span>
+</button>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2.5 shadow-md hover:-translate-y-0.5 transition-all" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Submit Brief &amp; Request Scope</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Live Recommendation Summary Panel (4 Cols sticky sidebar) -->
+<aside class="lg:col-span-4 w-full sticky top-28 space-y-6">
+<div class="bg-canvas-white rounded-xl shadow-md p-6 sm:p-7 space-y-6">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-widest text-signature-orange font-semibold">Real-Time Fit Analysis</span>
+<span class="material-symbols-outlined text-deep-teal text-[20px]">analytics</span>
+</div>
+<div class="space-y-1.5 pb-4">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted">Recommended Engagement Tier</p>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-tight" id="sidebar-fit-title">
+              Brand Identity &amp; Digital Flagship Sprint
+            </h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[13px] pt-1" id="sidebar-fit-desc">
+              Engineered for entities launching or repositioning. Delivers foundational identity systems, high-speed web presence, and positioning guides.
+            </p>
+</div>
+<!-- Disciplines list -->
+<div class="space-y-2.5 pt-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted block">Selected Disciplines (<span id="disc-count">2</span>)</span>
+<div class="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto pr-1" id="sidebar-disciplines-list">
+<span class="px-2.5 py-1 rounded bg-deep-teal-soft text-primary font-label-sm text-label-sm">Brand Strategy &amp; Identity</span>
+<span class="px-2.5 py-1 rounded bg-deep-teal-soft text-primary font-label-sm text-label-sm">Web Flagship Design &amp; Dev</span>
+</div>
+</div>
+<!-- Investment snapshot -->
+<div class="p-4 rounded-lg bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted block">Projected Investment Horizon</span>
+<p class="font-headline-sm text-headline-sm text-on-surface" id="sidebar-investment-value">PKR 250,000 – PKR 500,000</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-[12px]" id="sidebar-timeline-value">Sprint (3–4 Weeks) • Milestone Billing</p>
+</div>
+<!-- The 6-Step Protocol Card -->
+<div class="space-y-3 pt-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold block">The 6-Step Engagement Protocol</span>
+<ol class="space-y-2 text-[12px] font-body-sm text-charcoal-body">
+<li class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-deep-teal-soft text-primary flex items-center justify-center font-bold text-[10px]">1</span>
+<span>Complete this 5-minute technical brief</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-deep-teal-soft text-primary flex items-center justify-center font-bold text-[10px]">2</span>
+<span>Leadership scope review (within 24 hours)</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-deep-teal-soft text-primary flex items-center justify-center font-bold text-[10px]">3</span>
+<span>Optional 15-min technical alignment call</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-deep-teal-soft text-primary flex items-center justify-center font-bold text-[10px]">4</span>
+<span>Binding fixed-fee commercial proposal</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-deep-teal-soft text-primary flex items-center justify-center font-bold text-[10px]">5</span>
+<span>Dedicated partner kickoff &amp; sprint plan</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-deep-teal-soft text-primary flex items-center justify-center font-bold text-[10px]">6</span>
+<span>Transparent bi-weekly staging reviews</span>
+</li>
+</ol>
+</div>
+<!-- Security note -->
+<div class="pt-2 flex items-center gap-2 text-charcoal-muted text-[11px] font-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">lock</span>
+<span>Strict Client Confidentiality • Lahore Studio IP Assurance</span>
+</div>
+</div>
+</aside>
+</div>
+</section>
+<!-- Pathway Option B: Direct RFP / Custom Brief (Hidden initially) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-12 w-full hidden" id="pathway-rfp-container">
+<div class="max-w-3xl mx-auto bg-canvas-white p-8 sm:p-12 rounded-xl shadow-sm space-y-8">
+<div class="space-y-2">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-deep-teal-soft text-primary text-label-sm font-label-sm uppercase tracking-wider">
+          Enterprise Pathway
+        </div>
+<h2 class="font-headline-md text-headline-md text-primary">Direct Executive RFP &amp; Bespoke Brief</h2>
+<p class="font-body-md text-body-md text-charcoal-muted">
+          For institutional tenders, multi-discipline outsourced briefs, or organizations with existing formal documentation.
+        </p>
+</div>
+<form class="space-y-6" onsubmit="handleRfpSubmission(event)">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Lead Principal Name *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="e.g. Asad Qureshi" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Corporate Email *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="asad@enterprise.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Organization / Brand *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="Organization name" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Budget Allocation Range</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="e.g. PKR 1,500,000+ or $6,000+" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary block">Executive Scope Summary &amp; Deliverables *</label>
+<textarea class="w-full p-4 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all resize-y" placeholder="Paste your executive summary, project goals, timeline milestones, or link to cloud brief (Google Drive / Notion / Dropbox)..." required="" rows="6"></textarea>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low space-y-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">attachment</span>
+<span>Attach RFP Document (PDF / DOCX up to 25MB)</span>
+</label>
+<input class="block w-full text-body-sm text-charcoal-muted file:mr-4 file:py-2.5 file:px-4 file:rounded-lg file:bg-primary file:text-on-primary file:font-label-sm file:uppercase file:border-0 hover:file:bg-deep-teal-dark cursor-pointer" type="file"/>
+</div>
+<div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+<button class="text-charcoal-muted hover:text-on-surface font-label-md text-label-md uppercase tracking-wider underline" onclick="switchPathway('finder')" type="button">
+            Return to Interactive Package Finder
+          </button>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider shadow-md transition-all" type="submit">
+            Submit Executive RFP Brief
+          </button>
+</div>
+</form>
+</div>
+</section>
+<!-- Alternative Pathway & Direct Contact Card -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-12 w-full">
+<div class="bg-primary text-on-primary rounded-xl shadow-xl p-8 sm:p-12 relative overflow-hidden">
+<!-- Decorative geometric SVG angle -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 opacity-10 pointer-events-none">
+<svg class="w-full h-full text-canvas-white fill-current" viewbox="0 0 200 200">
+<polygon points="100,0 200,100 100,200 0,100"></polygon>
+</svg>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-8 space-y-4">
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-primary-container font-semibold">Immediate Partner Access</span>
+<h2 class="font-headline-md text-headline-md text-on-primary">
+            Prefer a direct commercial conversation first?
+          </h2>
+<p class="font-body-md text-body-md text-on-primary-container max-w-2xl leading-relaxed">
+            Skip the intake form. Schedule a focused 15-minute technical scoping call directly with studio leadership to discuss high-level strategic alignment, timelines, and commercial parameters.
+          </p>
+<div class="pt-2 flex flex-wrap items-center gap-6 font-body-sm text-body-sm text-on-primary-container">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+              Lahore HQ • Sargodha Roots
+            </span>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+              executive@orangekitestudio.com
+            </span>
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+              Guaranteed Response in 24h
+            </span>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3.5">
+<a class="px-6 py-3.5 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider text-center shadow-md transition-all flex items-center justify-center gap-2" href="#" onclick="alert('Scheduling calendar launched for Bilal Haider (Head of Strategy)'); return false;">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Schedule 15-Min Scoping Call</span>
+</a>
+<a class="px-6 py-3.5 rounded-lg bg-canvas-white/10 hover:bg-canvas-white/20 text-on-primary font-label-md text-label-md uppercase tracking-wider text-center transition-all flex items-center justify-center gap-2" href="mailto:executive@orangekitestudio.com">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Email Leadership Directly</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial FAQs: Stoic Commercial Clarity -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full">
+<div class="space-y-4 mb-10">
+<span class="font-label-md text-label-md uppercase tracking-widest text-signature-orange font-semibold">Governance &amp; Engagement</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Frequently Addressed Inquiries</h2>
+<p class="font-body-md text-body-md text-charcoal-muted max-w-2xl">
+        Transparent terms, defined guardrails, and commercial boundaries before initiating work.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- FAQ 1 -->
+<div class="bg-canvas-white p-7 rounded-xl shadow-sm space-y-2.5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-signature-orange text-[22px]">schedule</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem]">How quickly will we receive a formal response?</h4>
+</div>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+          Every brief submitted is scrutinized by our partners within 24 business hours. If your requirements align with our capacity and domain authority, you will receive a scoping memorandum and recommended engagement schedule immediately.
+        </p>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-canvas-white p-7 rounded-xl shadow-sm space-y-2.5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-signature-orange text-[22px]">gavel</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem]">Are intake briefs covered by non-disclosure?</h4>
+</div>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+          Unconditionally. All commercial data, competitive insights, proprietary software ideas, and financial ranges submitted through this gateway are treated as strictly confidential under Pakistani and international corporate NDAs.
+        </p>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-canvas-white p-7 rounded-xl shadow-sm space-y-2.5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-signature-orange text-[22px]">find_in_page</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem]">Can we commission an audit before full commitment?</h4>
+</div>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+          Yes. Many enterprise clients begin with our standalone 360° Strategic Audit. We dissect your brand positioning, tech stack, UX speed, and search visibility, providing an objective roadmap before any larger retainers are engaged.
+        </p>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-canvas-white p-7 rounded-xl shadow-sm space-y-2.5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-signature-orange text-[22px]">splitscreen</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-[1.125rem]">What if our mandate spans multiple studio disciplines?</h4>
+</div>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+          Our studio operates horizontally. Rather than hiring disparate agencies for video, web, SEO, and social management, our fractional retainer packages unify these under a single strategy lead, reducing operational overhead by up to 40%.
+        </p>
+</div>
+</div>
+</section>
+<!-- Client-Side State & Micro-Interactivity Script -->
+<script>
+    const state = {
+      step: 1,
+      pathway: 'finder',
+      stage: 'launch',
+      disciplines: ['Brand Strategy & Identity', 'Web Flagship Design & Dev'],
+      timeline: 'Sprint (3-4 Weeks)',
+      budgetTier: 'tier1',
+      currency: 'PKR'
+    };
+
+    const stepTitles = {
+      1: "Brand Maturity & Primary Objective",
+      2: "Core Disciplines & Required Practices",
+      3: "Timeline Parameters & Capital Horizon",
+      4: "Lead Verification & Direct Review"
+    };
+
+    const currencyRates = {
+      tier1: { PKR: "PKR 250,000 – PKR 500,000", USD: "$900 – $1,800" },
+      tier2: { PKR: "PKR 500,000 – PKR 1,200,000", USD: "$1,800 – $4,300" },
+      tier3: { PKR: "PKR 180,000 – PKR 450,000+ / mo", USD: "$650 – $1,600+ / mo" },
+      tier4: { PKR: "Enterprise Scope (Custom)", USD: "Enterprise Scope ($5,000+)" }
+    };
+
+    function switchPathway(mode) {
+      state.pathway = mode;
+      const finderContainer = document.getElementById('pathway-finder-container');
+      const rfpContainer = document.getElementById('pathway-rfp-container');
+      const finderBtn = document.getElementById('tab-finder-btn');
+      const rfpBtn = document.getElementById('tab-rfp-btn');
+
+      if (mode === 'finder') {
+        finderContainer.classList.remove('hidden');
+        rfpContainer.classList.add('hidden');
+        finderBtn.className = "flex-1 py-3 px-5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 bg-primary text-on-primary shadow-sm";
+        rfpBtn.className = "flex-1 py-3 px-5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 bg-transparent text-charcoal-muted hover:text-on-surface hover:bg-surface-container-low";
+      } else {
+        finderContainer.classList.add('hidden');
+        rfpContainer.classList.remove('hidden');
+        rfpBtn.className = "flex-1 py-3 px-5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 bg-primary text-on-primary shadow-sm";
+        finderBtn.className = "flex-1 py-3 px-5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 bg-transparent text-charcoal-muted hover:text-on-surface hover:bg-surface-container-low";
+      }
+    }
+
+    function goToStep(targetStep) {
+      if (targetStep < 1 || targetStep > 4) return;
+      state.step = targetStep;
+
+      // Update UI panels
+      for (let i = 1; i <= 4; i++) {
+        const panel = document.getElementById(`step-panel-${i}`);
+        const badge = document.getElementById(`badge-step-${i}`);
+        if (i === targetStep) {
+          panel.classList.remove('hidden');
+          badge.className = "w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-primary text-on-primary";
+        } else if (i < targetStep) {
+          panel.classList.add('hidden');
+          badge.className = "w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-deep-teal-soft text-primary font-bold";
+        } else {
+          panel.classList.add('hidden');
+          badge.className = "w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md bg-surface-container text-charcoal-muted";
+        }
+      }
+
+      // Update progress bar & labels
+      document.getElementById('step-eyebrow').innerText = `Step 0${targetStep} of 04`;
+      document.getElementById('step-title-display').innerText = stepTitles[targetStep];
+      const percent = (targetStep / 4) * 100;
+      document.getElementById('step-progress-fill').style.width = `${percent}%`;
+
+      // Smooth scroll to top of card on step change
+      document.getElementById('step-eyebrow').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      computeRecommendation();
+    }
+
+    function updateStage(stageVal) {
+      state.stage = stageVal;
+      computeRecommendation();
+    }
+
+    function toggleDiscipline(checkbox) {
+      const val = checkbox.value;
+      if (checkbox.checked) {
+        if (!state.disciplines.includes(val)) state.disciplines.push(val);
+      } else {
+        state.disciplines = state.disciplines.filter(item => item !== val);
+      }
+      renderDisciplines();
+      computeRecommendation();
+    }
+
+    function renderDisciplines() {
+      const listContainer = document.getElementById('sidebar-disciplines-list');
+      const countEl = document.getElementById('disc-count');
+      countEl.innerText = state.disciplines.length;
+
+      if (state.disciplines.length === 0) {
+        listContainer.innerHTML = '<span class="text-charcoal-muted text-[12px] italic">None selected yet</span>';
+        return;
+      }
+
+      listContainer.innerHTML = state.disciplines.map(d => 
+        `<span class="px-2.5 py-1 rounded bg-deep-teal-soft text-primary font-label-sm text-label-sm">${d}</span>`
+      ).join('');
+    }
+
+    function updateTimeline(val) {
+      state.timeline = val;
+      computeRecommendation();
+    }
+
+    function updateBudgetTier(val) {
+      state.budgetTier = val;
+      computeRecommendation();
+    }
+
+    function toggleCurrency(curr) {
+      state.currency = curr;
+      const pkrBtn = document.getElementById('curr-pkr-btn');
+      const usdBtn = document.getElementById('curr-usd-btn');
+
+      if (curr === 'PKR') {
+        pkrBtn.className = "px-2.5 py-1 text-label-sm font-label-sm uppercase rounded bg-canvas-white text-primary font-semibold shadow-xs";
+        usdBtn.className = "px-2.5 py-1 text-label-sm font-label-sm uppercase rounded text-charcoal-muted hover:text-on-surface";
+      } else {
+        usdBtn.className = "px-2.5 py-1 text-label-sm font-label-sm uppercase rounded bg-canvas-white text-primary font-semibold shadow-xs";
+        pkrBtn.className = "px-2.5 py-1 text-label-sm font-label-sm uppercase rounded text-charcoal-muted hover:text-on-surface";
+      }
+
+      // Update text in radio cards
+      document.getElementById('curr-tier-1-txt').innerText = currencyRates.tier1[curr];
+      document.getElementById('curr-tier-2-txt').innerText = currencyRates.tier2[curr];
+      document.getElementById('curr-tier-3-txt').innerText = currencyRates.tier3[curr];
+      document.getElementById('curr-tier-4-txt').innerText = currencyRates.tier4[curr];
+
+      computeRecommendation();
+    }
+
+    function computeRecommendation() {
+      const fitTitle = document.getElementById('sidebar-fit-title');
+      const fitDesc = document.getElementById('sidebar-fit-desc');
+      const invValue = document.getElementById('sidebar-investment-value');
+      const timeValue = document.getElementById('sidebar-timeline-value');
+
+      // Determine package archetype based on stage & discipline count
+      if (state.stage === 'audit') {
+        fitTitle.innerText = "360° Diagnostic Growth Audit";
+        fitDesc.innerText = "Comprehensive audit of your existing brand touchpoints, user friction, conversion data, and search footprint.";
+      } else if (state.stage === 'outsource' || state.disciplines.length >= 4) {
+        fitTitle.innerText = "Integrated Growth Retainer (Fractional)";
+        fitDesc.innerText = "Full-service retained strategic capacity deploying brand, video, performance UX, social creative, and automated workflows.";
+      } else if (state.stage === 'grow') {
+        fitTitle.innerText = "Brand Evolution & Digital Flagship";
+        fitDesc.innerText = "Tailored for scaling entities ready to consolidate category authority through modernized design and technical web performance.";
+      } else {
+        fitTitle.innerText = "Brand Launch & Web Architecture Sprint";
+        fitDesc.innerText = "Positioning, core brand identity guidelines, visual system, and modern digital presence engineered from zero to one.";
+      }
+
+      // Update investment display
+      invValue.innerText = currencyRates[state.budgetTier][state.currency];
+      timeValue.innerText = `${state.timeline} • Milestone Billing`;
+    }
+
+    function handleBriefSubmission(e) {
+      e.preventDefault();
+      const name = document.getElementById('lead_name').value;
+      const comp = document.getElementById('lead_company').value;
+      alert(`Thank you, ${name}. Your project brief for ${comp} has been recorded under NDA. Bilal Haider and the studio partners will review your scope within 24 hours.`);
+    }
+
+    function handleRfpSubmission(e) {
+      e.preventDefault();
+      alert("Executive RFP successfully received. Our director of client engagements will acknowledge receipt and deliver the preliminary scoping response within 24 hours.");
+    }
+
+    // Initialize
+    renderDisciplines();
+    computeRecommendation();
+  </script>
+</div></main><footer class="w-full bg-sand-beige-light shadow-[0_-1px_12px_rgba(44,44,44,0.03)]"><div class="max-w-7xl mx-auto px-6 lg:px-12 pt-20 pb-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16"><div class="lg:col-span-4 flex flex-col justify-between space-y-6"><div class="space-y-4"><div class="flex items-center gap-3"><img alt="Orange Kite Studio Brand Mark" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1URBz33YUnZyJrX9DX6-YOWJ2dzMXfBxtUrpPn5wDbb9WRsonmaCwiLYkaPUfPgkhufd85pzTA2PXGfgPbYVJSMAVNQEgNWKNspX02Ff3Dvp8htN1AZzKqCCRVdvGJ569sibeV17ogDXLwdHztFqY5YMmphuR6hWIaPUj-GyX9qyum0jtUIkAQxYUj1-DrnlOERVJe81ypGZFQ47Cdv7f4ih2O0fTOPDW8DEiTx9Zhi"/><span class="font-label-lg text-label-lg tracking-[0.22em] uppercase text-on-surface">Orange Kite Studio</span></div><p class="font-headline-sm text-headline-sm text-primary max-w-sm leading-snug">Play to Lead. Creative intelligence for market leaders.</p><p class="font-body-sm text-body-sm text-charcoal-muted max-w-sm">Refined brand architecture, dynamic motion, and strategic digital experiences engineered for category authority.</p></div><div class="space-y-1.5 pt-2"><span class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted block">Studio Presence</span><p class="font-body-sm text-body-sm text-on-surface font-medium">Lahore, Pakistan • Sargodha Roots • Global Reach</p></div></div><div class="lg:col-span-2 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Navigation</p><ul class="space-y-2.5"><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="home" href="#">Home</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="work" href="#">Work</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Services</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="packages" href="#">Packages</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="insights" href="#">Insights</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="about" href="#">About</a></li></ul></div><div class="lg:col-span-3 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Services</p><ul class="grid grid-cols-1 gap-2.5"><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Brand Strategy</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Social Media</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">SEO</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Video</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">2D Animation</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Web Design</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">AI Solutions</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">E-Commerce</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Brand Management</a></li></ul></div><div class="lg:col-span-3 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Editorial Dispatch</p><p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Receive quarterly strategic briefings on design intellect, regional consumer psychology, and market advantage.</p><form class="space-y-3 pt-1"><div class="relative"><input class="w-full h-12 px-4 rounded-lg bg-canvas-white font-body-sm text-body-sm text-on-surface placeholder:text-outline-variant shadow-[0_1px_4px_rgba(44,44,44,0.04)] focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="executive@enterprise.com" type="email"/></div><button class="w-full h-11 px-5 rounded-lg bg-deep-teal text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-deep-teal-dark hover:text-on-primary transition-all flex items-center justify-center gap-2" type="button">Subscribe</button></form></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-charcoal-muted"><p class="">© 2025 Orange Kite Studio. All rights reserved.</p><div class="flex items-center gap-6 font-label-sm text-label-sm tracking-wider uppercase"><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Service</a><a class="hover:text-on-surface transition-colors" href="#">Lahore Studio</a></div></div></div></footer>
+</body></html>

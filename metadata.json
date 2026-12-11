@@ -1,0 +1,8 @@
+{
+  "name": "Orange Kite Studio",
+  "description": "Orange Kite Studio brings creative intelligence to market leaders. Strategic branding, advertising, AI automation, video production, e-commerce, and high-performance digital execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

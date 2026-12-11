@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface":"#1b1c1c","on-primary-fixed-variant":"#00504a","secondary-fixed":"#ffdcc5","on-secondary-container":"#663100","on-surface-variant":"#3e4947","on-background":"#1b1c1c","tertiary-fixed-dim":"#d0c5b5","surface-container-high":"#eae7e7","surface-bright":"#fcf9f8","on-tertiary-fixed-variant":"#4d4639","secondary-fixed-dim":"#ffb783","sand-beige":"#E8DCCB","on-primary-fixed":"#00201d","surface-dim":"#dcd9d9","on-secondary":"#ffffff","secondary-container":"#fc8f34","error-container":"#ffdad6","deep-teal-dark":"#0A4E49","surface":"#fcf9f8","tertiary-container":"#71685a","on-tertiary-container":"#f5e8d7","charcoal-body":"#2C2C2C","tertiary-fixed":"#ede1d0","on-error":"#ffffff","on-tertiary":"#ffffff","signature-orange-hover":"#CF6D17","surface-container":"#f0eded","sand-beige-light":"#F7F4EE","canvas-white":"#FFFFFF","outline-variant":"#bdc9c6","on-secondary-fixed-variant":"#713700","signature-orange-tint":"#FDF2E9","charcoal-muted":"#545454","deep-teal":"#0F766E","on-secondary-fixed":"#301400","error":"#ba1a1a","primary-fixed":"#9cf2e8","surface-container-lowest":"#ffffff","surface-container-highest":"#e4e2e1","on-primary-container":"#a3faef","outline":"#6e7977","background":"#fcf9f8","surface-variant":"#e4e2e1","on-tertiary-fixed":"#201b10","primary-container":"#0f766e","deep-teal-soft":"#E6F2F0","inverse-primary":"#80d5cb","surface-container-low":"#f6f3f2","signature-orange":"#E67E22","primary":"#005c55","tertiary":"#585043","on-primary":"#ffffff","surface-tint":"#006a63","inverse-on-surface":"#f3f0f0","inverse-surface":"#303030","primary-fixed-dim":"#80d5cb","on-error-container":"#93000a","secondary":"#944a00"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","gutter-mobile":"1rem","margin":"4rem","space-sm":"0.5rem","space-lg":"1.5rem","margin-mobile":"1.25rem","space-2xl":"4rem","margin-tablet":"2rem","gutter-tablet":"1.25rem","space-xl":"2.5rem","space-md":"1rem","space-3xl":"6.5rem","space-xs":"0.25rem"},fontFamily:{"subheading":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"headline-lg-mobile":["Playfair Display"],"headline-md-mobile":["Playfair Display"],"display-hero":["Playfair Display"],"headline-lg":["Playfair Display"],"headline-sm":["Inter"],"body-md":["Inter"],"display-hero-mobile":["Playfair Display"],"headline-md":["Playfair Display"],"body-sm":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"]},fontSize:{"subheading":["1.125rem",{"lineHeight":"1.45","letterSpacing":"-0.005em","fontWeight":"500"}],"body-lg":["1.125rem",{"lineHeight":"1.65","letterSpacing":"0em","fontWeight":"400"}],"label-md":["0.75rem",{"lineHeight":"1.2","letterSpacing":"0.08em","fontWeight":"600"}],"headline-lg-mobile":["2rem",{"lineHeight":"1.2","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-md-mobile":["1.75rem",{"lineHeight":"1.25","letterSpacing":"-0.01em","fontWeight":"600"}],"display-hero":["4.5rem",{"lineHeight":"1.08","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-lg":["3rem",{"lineHeight":"1.15","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["1.375rem",{"lineHeight":"1.35","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["1rem",{"lineHeight":"1.6","letterSpacing":"0em","fontWeight":"400"}],"display-hero-mobile":["2.75rem",{"lineHeight":"1.15","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["2.25rem",{"lineHeight":"1.25","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["0.875rem",{"lineHeight":"1.5","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["0.6875rem",{"lineHeight":"1.2","letterSpacing":"0.04em","fontWeight":"500"}],"label-lg":["0.875rem",{"lineHeight":"1.2","letterSpacing":"0.06em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="flex items-center gap-3.5 group" data-path="home" href="#"><img alt="Orange Kite Studio Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1URBz33YUnZyJrX9DX6-YOWJ2dzMXfBxtUrpPn5wDbb9WRsonmaCwiLYkaPUfPgkhufd85pzTA2PXGfgPbYVJSMAVNQEgNWKNspX02Ff3Dvp8htN1AZzKqCCRVdvGJ569sibeV17ogDXLwdHztFqY5YMmphuR6hWIaPUj-GyX9qyum0jtUIkAQxYUj1-DrnlOERVJe81ypGZFQ47Cdv7f4ih2O0fTOPDW8DEiTx9Zhi"/><span class="font-label-lg text-label-lg tracking-[0.2em] uppercase text-on-surface group-hover:text-primary transition-colors">Orange Kite Studio</span></a><nav class="hidden lg:flex items-center gap-9" data-active-classes="text-primary font-semibold"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="work" href="#">Work</a><a class="font-body-sm text-body-sm text-primary font-semibold hover:text-on-surface transition-colors tracking-wide" data-path="services" href="#">Services</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="packages" href="#">Packages</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="insights" href="#">Insights</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="about" href="#">About</a></nav><div class="flex items-center gap-5"><a class="inline-flex items-center justify-center px-6 py-2.5 rounded-lg bg-signature-orange text-on-secondary font-label-md text-label-md tracking-wider uppercase shadow-[0_2px_10px_rgba(230,126,34,0.25)] hover:bg-signature-orange-hover hover:text-on-secondary transition-all transform hover:-translate-y-0.5" data-path="start-a-project" href="#">Start a Project</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Hero Header / Architectural Orientation -->
+<section class="relative w-full pt-16 pb-20 px-6 lg:px-12 bg-surface overflow-hidden">
+<!-- Subtle architectural background accents -->
+<div class="absolute top-0 right-1/4 w-96 h-96 bg-sand-beige/40 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute bottom-10 left-10 w-72 h-72 bg-deep-teal-soft/60 rounded-full blur-2xl pointer-events-none -z-10"></div>
+<div class="max-w-7xl mx-auto flex flex-col items-start">
+<!-- Eyebrow -->
+<div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-surface-container-low mb-6">
+<span class="w-2 h-2 rounded-full bg-signature-orange inline-block"></span>
+<span class="font-label-md text-label-md tracking-[0.2em] uppercase text-charcoal-muted">Capabilities &amp; Practice Areas</span>
+</div>
+<!-- Main Headline & Editorial Frame -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end w-full mb-12">
+<h1 class="lg:col-span-8 font-headline-lg text-headline-lg text-charcoal-body tracking-tight">
+          Services built to work together. <br class="hidden sm:inline"/>
+<span class="italic font-display-hero text-deep-teal">Engineered to lead.</span>
+</h1>
+<p class="lg:col-span-4 font-body-lg text-body-lg text-charcoal-muted leading-relaxed pb-2">
+          We think before we create. Start with one focused practice or assemble a coordinated brand-growth system designed to give your enterprise an uncontested market edge.
+        </p>
+</div>
+<!-- Micro Trust Bar -->
+<div class="w-full py-4 px-6 rounded-xl bg-sand-beige-light flex flex-wrap items-center justify-between gap-4 text-charcoal-muted mb-10 shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[18px]">verified</span>
+<span class="font-label-md text-label-md tracking-wider uppercase">9 Core Disciplines</span>
+</div>
+<span class="hidden md:inline-block text-outline-variant font-light">•</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[18px]">psychology</span>
+<span class="font-label-md text-label-md tracking-wider uppercase">Direct Partner Oversight</span>
+</div>
+<span class="hidden md:inline-block text-outline-variant font-light">•</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[18px]">calendar_today</span>
+<span class="font-label-md text-label-md tracking-wider uppercase">Clear Scope &amp; Fixed Timelines</span>
+</div>
+<span class="hidden md:inline-block text-outline-variant font-light">•</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-signature-orange text-[18px]">bolt</span>
+<span class="font-label-md text-label-md tracking-wider uppercase text-charcoal-body">Zero Fluff Protocol</span>
+</div>
+</div>
+<!-- Filter / Category Pill Navigation -->
+<div class="w-full flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar" id="service-filters">
+<button class="service-pill-btn active px-4 py-2 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-deep-teal text-on-primary whitespace-nowrap shadow-sm" onclick="filterServices('all', this)">
+          All Services
+        </button>
+<button class="service-pill-btn px-4 py-2 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-low hover:bg-surface-container text-charcoal-muted hover:text-charcoal-body whitespace-nowrap" onclick="filterServices('strategy', this)">
+          Brand Strategy &amp; Identity
+        </button>
+<button class="service-pill-btn px-4 py-2 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-low hover:bg-surface-container text-charcoal-muted hover:text-charcoal-body whitespace-nowrap" onclick="filterServices('digital', this)">
+          Websites &amp; E-Commerce
+        </button>
+<button class="service-pill-btn px-4 py-2 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-low hover:bg-surface-container text-charcoal-muted hover:text-charcoal-body whitespace-nowrap" onclick="filterServices('media', this)">
+          Cinematic Media &amp; 3D
+        </button>
+<button class="service-pill-btn px-4 py-2 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-low hover:bg-surface-container text-charcoal-muted hover:text-charcoal-body whitespace-nowrap" onclick="filterServices('automation', this)">
+          AI &amp; Automation
+        </button>
+<button class="service-pill-btn px-4 py-2 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-low hover:bg-surface-container text-charcoal-muted hover:text-charcoal-body whitespace-nowrap" onclick="filterServices('growth', this)">
+          Brand Management
+        </button>
+</div>
+</div>
+</section>
+<!-- The 9 Core Capabilities Matrix -->
+<section class="w-full px-6 lg:px-12 py-12 bg-sand-beige-light/50">
+<div class="max-w-7xl mx-auto space-y-12" id="services-grid">
+<!-- Service 01: Brand Strategy & Identity -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="strategy">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">01</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Foundation</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                Brand Strategy &amp; Identity
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Positioning, verbal messaging frameworks, visual identity systems, typography &amp; color architecture, and comprehensive brand books built to command categorical authority.
+              </p>
+</div>
+<!-- Micro specs -->
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Timeline</span>
+<span>4 - 6 Weeks</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Engagement Mode</span>
+<span>Dedicated Sprint</span>
+</div>
+</div>
+</div>
+<!-- Deliverables & Outcomes -->
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Brand Architecture</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Market niche positioning &amp; competitive narrative framework.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Logo Lockups</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Adaptive mark suites for print, dynamic screen &amp; app icons.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Design System</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Color spaces, typographic pairing rules &amp; grid parameters.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Collateral Suite</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Executive stationery, decks, and physical brand touchpoints.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">Immediate category differentiation &amp; visual gravity</span>
+</div>
+</div>
+<!-- Visual Showcase Thumbnail -->
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-sand-beige relative shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sophisticated branding identity suite on textured paper stock with sharp typography and warm neutral beige aesthetics, executive mood, pristine studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEPEQRl1vbI4zEyU-ETuNRranGACwn4DwsSsyEtbaPuPgjoGeTaeBUGrv2Xrj6Fl0ps90SmF6rdGaePoPlC9xIDJ6GgT_hCCPMxwyRjJkB7aAykgz_qNw_yKumOPYTclCcnFCm2_FnT4FNP4ybTMacbtngrIVtZXwm6vscS6eLgJk1zYElx4dfGxO3YA7wl3ZKhyM69SrrKGZ2OtGHIYU7bzseMhHXMEmU-ncsyEk"/>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Initiate Strategy Sprint
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 02: Website Design & Development -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="digital">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">02</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Digital Flagship</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                Website Design &amp; Development
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                High-converting corporate flagships, bespoke editorial UI/UX, responsive Webflow &amp; custom code architecture, and performance-optimized load speeds under 1.2s.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Timeline</span>
+<span>5 - 8 Weeks</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Tech Stack</span>
+<span>Tailwind, Webflow, React, Next.js</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Interactive Prototypes</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Figma-crafted micro-interactions and rigorous UX flows.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Technical Architecture</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Clean modular frontend engineered for effortless scaling.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">CMS Integration</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Empowering your marketing team with frictionless editing.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">SEO Foundations</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Schema markup, OpenGraph assets, and core web vitals.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">95+ PageSpeed Index &amp; 2.4x retention</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-surface relative shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-resolution digital screen showing a luxury minimalist web user interface layout with dark teal tones and crisp typography, contemporary desktop setup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTCtNGpNzi11ibr_9Wd9BD0Yu8k8Dbz34shVLKrKSLy2lBHSo2nO6CIjuEzJB2PFRMGuOzbKSclaI_hpkwNsHMaHe5CWs3-4UFsI06geIwXOomKFDIqrdO6JYSUUZj4vZO9MZnhGdpOalARg-o4tuwhbsu64VWdIPrHns8J3rFFkBQuOYmCYiarClQGlJCjFCM-5mpwEXDM2Ntdyrg7mkuQHqM5ZqGf9ZAlZQ5Xec"/>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Commission Flagship
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 03: E-Commerce Store Solutions (NEW) -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="digital">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">03</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-signature-orange-tint text-signature-orange font-label-sm text-label-sm uppercase tracking-wider">New Capability</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                E-Commerce Store Solutions
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Digital storefronts built to convert. UX strategy to launch, refined multi-currency architectures, custom Shopify/WooCommerce builds, and frictionless checkout funnels.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Timeline</span>
+<span>6 - 10 Weeks</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Platform Specialization</span>
+<span>Shopify Plus, Headless Commerce</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Custom UX/UI</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Luxury product displays, category filtering, and mobile-first tap targets.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">ERP &amp; Gateway Integration</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Stripe, Paymob, COD, and local regional payment pipelines.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Product Architecture</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Inventory sync, taxonomy structuring, variant configuration.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Conversion Optimization</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">One-click checkouts, upsell mechanics, and cart recovery flows.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">+38% Average Cart Value via friction reduction</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-surface relative shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Refined luxury e-commerce product detail page showcasing an artisanal perfume bottle with clean layout, tactile materials, warm lighting, elegant typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHSzZGo2dWCWHXaDxrBRrchg5sJpl87xxCkTqn3_KZEbLC1YmeUHFsHoYq0BNpgFAMablmM9K_OhrRiV22Lis1BkvAnmUtkXHLb7n0knBR9xjnWEx6FP6GgegbfjvcvSAKEClcKq05ry9dPi9e-NlUyvQVDl7LGhyNNCv5K0yV7TqilxYlRaYNIxnaAmza3Jt7WJ6L484PRA4sWaHFuNsh551vbPmCVdsNxX2q6Dk"/>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Launch Digital Store
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 04: AI-Powered Virtual Assistance (NEW) -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="automation">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">04</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-signature-orange-tint text-signature-orange font-label-sm text-label-sm uppercase tracking-wider">New Capability</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                AI-Powered Virtual Assistance
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Intelligent automation systems. Multichannel customer triage, automated lead qualification, internal workflow acceleration, and custom LLM knowledge training.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Timeline</span>
+<span>3 - 4 Weeks</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Architecture</span>
+<span>Custom OpenAI/Claude API RAG Stack</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Custom AI Agents</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Brand-aligned conversational assistants for web &amp; mobile.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">CRM &amp; WhatsApp Integration</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Automated lead routing straight into HubSpot or Salesforce.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Knowledge Training</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Strict documentation bounding to prevent hallucinations.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Monthly Analytics</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Query intent clustering, resolution rate, and response audits.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">24/7 sub-10 second resolution &amp; 60% workload drop</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-deep-teal-dark p-6 flex flex-col justify-between text-on-primary relative shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Status: Operational</span>
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm mb-1 text-on-primary">Intelligence in Motion</p>
+<p class="font-body-sm text-body-sm text-sand-beige opacity-90">Trained directly on your enterprise catalogs and brand voice guidelines.</p>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest/20 rounded-full overflow-hidden">
+<div class="h-full bg-signature-orange rounded-full w-4/5"></div>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Deploy AI Automation
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 05: Video Production -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="media">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">05</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Cinematic</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                Video Production
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Cinematic brand films, commercial video reels, founder mini-documentaries, and art-directed campaign assets capturing authentic emotional resonance.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Timeline</span>
+<span>3 - 6 Weeks</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Production Tier</span>
+<span>4K Cinema Rig / Studio &amp; Location</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Creative Scripting</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Narrative storyboards, voiceover scripts, shot lists.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">On-Location Cinematic Shoots</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Art direction, dual-camera setups, high-fidelity audio capture.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Sound Design &amp; Scoring</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Custom audio beds, spatial mixing, crisp voice equalization.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Color Grading &amp; Cutdowns</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Editorial film grade with 9:16 and 16:9 multichannel exports.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">Elevated enterprise prestige &amp; institutional investor trust</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-surface relative shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cinematographer operating a professional cinema camera in an atmospheric architectural studio, soft golden hour lighting, deep contrast, editorial frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAirFeJK6cwqu4_uluoKSt68NgscfxInXaAJQGlsenbZKh27IljJIRgE1KkjtEx5uTGWgcCkzZYgAEmNTWzCWNo0CsnDeKkbx4Z2QDwPA-S2Zk4rDc0zzcZ4paTnmUUh3g4jIQjzSKQA9d8GCRe1fhVaQCv3WNF6N9Y2aonz7fy4dbrlZsSvTRmXSXbFte7ztaP4sC9pps9oCGc3Ss1TfIICHY2QayxRQND5vxKGmI"/>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Book Production Reel
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 06: 2D Animation & VFX -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="media">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">06</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Motion Identity</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                2D Animation &amp; VFX
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Animated technical explainers, kinetic brand typography, motion identity systems, and composite VFX bringing complex abstract propositions to vivid light.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Timeline</span>
+<span>3 - 5 Weeks</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Format Pipeline</span>
+<span>Lottie, SVG JSON, 4K ProRes</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Motion Guidelines</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Easing curves, kinetic physics rules, and brand timing palettes.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Lottie / Code Exports</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Ultra-lightweight vector web animations with zero frame drop.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Technical Explainers</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Deconstructing enterprise SaaS architectures into digestible motion.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Kinetic Social Kits</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Reusable typography templates for marketing velocity.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">Crystal clear buyer comprehension of complex products</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-surface relative shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Geometric abstract 2D motion graphics composition with clean lines, teal and orange vectors, minimalist architectural precision on a warm cream canvas." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeaH5sbIOG5yV1Esi-fRzmnqSj1OBOfdYsNAs8PRtyNzEJnSpMcHCNda0gFh4HzIwQIOYtqou52RNZ0WWe7oWVk4B6eIRprpJFQdl-KhB7YJIyKkIQKOnuSfcngT44ZrEuQAByGcEg1EqTdQcbohjvURUo4Ugzq47Mgb1yTx9dz6NO4v1q-LDQ8DFWWzjo9AKmwxE52mGIi42PdxeDd58hFbX_37WKzcNym_1CU1w"/>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Commission Animation
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 07: SEO & Search Visibility -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="growth">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">07</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Search Intel</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                SEO &amp; Search Visibility
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Content-led organic authority, technical infrastructure audits, regional Lahore/GCC/Global local SEO, and competitive keyword domination.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Mode</span>
+<span>Initial Foundation + Monthly Governance</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Primary Focus</span>
+<span>Commercial High-Intent Keyword Sets</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Technical Health Audit</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Crawl budget remediation, indexation repairs, and semantic tags.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Keyword Architecture</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">90-day search roadmap targeting high-intent decision makers.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Editorial Strategy</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Authoritative long-form articles written with domain expertise.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Rank Tracking</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Executive dashboard with zero vanity fluff and actionable ROI.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">Uncontested Google Page 1 ownership for key market terms</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<!-- Data Visualization Mock -->
+<div class="w-full h-48 sm:h-56 rounded-lg bg-surface-container p-5 flex flex-col justify-between shadow-inner">
+<div class="flex items-center justify-between text-charcoal-muted font-label-sm text-label-sm uppercase">
+<span>Organic Search Growth</span>
+<span class="text-deep-teal font-bold">+184% YOY</span>
+</div>
+<svg class="w-full h-24 text-deep-teal" fill="none" viewbox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 65 Q 40 50, 70 55 T 130 35 T 200 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+<path d="M0 65 Q 40 50, 70 55 T 130 35 T 200 10 L 200 80 L 0 80 Z" fill="currentColor" fill-opacity="0.08"></path>
+</svg>
+<p class="font-body-sm text-body-sm text-charcoal-muted text-center">Continuous compound ranking trajectory</p>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Request SEO Audit
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 08: Social Media Management -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="growth">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">08</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Social Presence</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                Social Media Management
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Tactical content planning, high-converting static &amp; reel design, community growth protocols, and performance metrics. Zero guesswork, zero cookie-cutter posts.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Mode</span>
+<span>Monthly Recurring Retainer</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Active Channels</span>
+<span>LinkedIn, Instagram, YouTube</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Content Calendars</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Pre-approved monthly editorial themes backed by industry trends.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Creative Production</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Premium static carousels, short-form reels, bespoke typography.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Strategic Copywriting</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Persuasive, founder-aligned captions engineered for engagement.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Paid Amplification</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Targeted ad sets on Meta &amp; LinkedIn for qualified inbound leads.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">Consistent high-trust dialogue with key market prospects</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-surface relative shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Curated grid of minimalist editorial social media cards featuring bold typography, clean negative space, and deep teal design highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEIN-gdYafWvixLEI3VjypsAYq7xMpGTz_ruK3i_F3n9raDz6KY9NrRAGWUxbT9ik6weZL4KVPV3q7_m_lUqhOWH7ncSxk-KtWrwgGHz5OD33lpm5lURURFLlyIrxRi2-RwXmrQsex4wkelMd6S_RdgDT_4ZI6yRnJhs9lgwUJvk9Vrp7Z40-_W49wYgWtCe58g1dhtVNFkbpAYPlzk98a0ic3REeFEyOVXcZCU1M"/>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Manage Brand Channels
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Service 09: Brand Management & Retainers -->
+<article class="service-card group w-full bg-canvas-white rounded-xl p-8 lg:p-12 shadow-sm hover:shadow-xl transition-all duration-300 relative overflow-hidden" data-category="growth">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-4 flex flex-col justify-between h-full space-y-6">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-lg text-label-lg font-bold text-signature-orange">09</span>
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+<span class="px-2.5 py-0.5 rounded bg-deep-teal-soft text-deep-teal font-label-sm text-label-sm uppercase tracking-wider">Executive Partner</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-body group-hover:text-deep-teal transition-colors mb-3">
+                Brand Management &amp; Retainers
+              </h2>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+                Ongoing strategic oversight, marketing coordination, campaign governance, keeping your brand composed, coherent, and dominant under market pressure.
+              </p>
+</div>
+<div class="pt-4 space-y-2 text-charcoal-muted">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Delivery Mode</span>
+<span>Fractional Creative Director + Team</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-medium text-charcoal-body">Cadence</span>
+<span>Weekly Sprints &amp; Quarterly Audits</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-container-low rounded-lg p-6 lg:p-8 space-y-6">
+<span class="font-label-md text-label-md text-deep-teal uppercase tracking-widest block">Core Deliverables</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Strategy Sprints</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Regular executive realignment to adapt to changing competitor tactics.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Quality Governance</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Rigorous review of all customer-facing assets before deployment.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Cross-Channel Alignment</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Ensuring sales decks, web, and campaigns speak with one unified voice.</p>
+</div>
+<div class="space-y-1">
+<p class="font-subheading text-subheading text-charcoal-body">Quarterly Growth Audits</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Comprehensive evaluation of market positioning and commercial lift.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-charcoal-body/5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-charcoal-muted uppercase">Outcome Metric</span>
+<span class="font-body-sm text-body-sm text-deep-teal font-semibold">Total brand cohesion across every touchpoint without internal friction</span>
+</div>
+</div>
+<div class="lg:col-span-3 h-full flex flex-col justify-between space-y-4">
+<div class="w-full h-48 sm:h-56 rounded-lg overflow-hidden bg-sand-beige-light p-6 flex flex-col justify-center items-center text-center shadow-inner">
+<span class="material-symbols-outlined text-deep-teal text-4xl mb-2">shield_with_heart</span>
+<p class="font-headline-sm text-headline-sm text-charcoal-body mb-1">Guaranteed Cohesion</p>
+<p class="font-body-sm text-body-sm text-charcoal-muted">Never compromise market standing with rushed or unaligned collateral.</p>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-surface hover:bg-deep-teal text-charcoal-body hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all" data-path="start-a-project" href="#">
+              Retain Studio Oversight
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- "How Our Capabilities Integrate" Architectural Section -->
+<section class="w-full py-24 px-6 lg:px-12 bg-surface border-y border-outline-variant/20">
+<div class="max-w-7xl mx-auto space-y-16">
+<div class="max-w-3xl space-y-4">
+<div class="inline-flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-deep-teal"></span>
+<span class="font-label-md text-label-md tracking-widest uppercase text-deep-teal">The Cohesive Engine</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-body">
+          How our capabilities integrate.
+        </h2>
+<p class="font-headline-sm text-headline-sm text-primary font-normal">
+          "No isolated silos. Every asset compounds market equity."
+        </p>
+<p class="font-body-lg text-body-lg text-charcoal-muted">
+          Most agencies fracture production across disparate contractors, diluting your message. We run a closed-loop creative system where strategy directly dictates interface, media amplifies message, and automation scales response.
+        </p>
+</div>
+<!-- Architectural Workflow Diagram -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+<!-- Step 1 -->
+<div class="bg-sand-beige-light rounded-xl p-8 relative flex flex-col justify-between min-h-[300px] shadow-sm">
+<div>
+<div class="w-10 h-10 rounded-lg bg-deep-teal text-on-primary flex items-center justify-center font-bold mb-6">
+              01
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body mb-2">Core Strategy</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">
+              Market positioning, category definition, messaging architecture, and narrative anchors.
+            </p>
+</div>
+<div class="pt-6 border-t border-charcoal-body/10 text-deep-teal font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+            Informs All Touchpoints →
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-low rounded-xl p-8 relative flex flex-col justify-between min-h-[300px] shadow-sm">
+<div>
+<div class="w-10 h-10 rounded-lg bg-surface-container text-deep-teal flex items-center justify-center font-bold mb-6">
+              02
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body mb-2">Digital Flagship</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">
+              Web &amp; E-Commerce structures built cleanly on top of verified brand guidelines for maximum conversion.
+            </p>
+</div>
+<div class="pt-6 border-t border-charcoal-body/10 text-deep-teal font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+            Houses The Pipeline →
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="bg-sand-beige-light rounded-xl p-8 relative flex flex-col justify-between min-h-[300px] shadow-sm">
+<div>
+<div class="w-10 h-10 rounded-lg bg-deep-teal text-on-primary flex items-center justify-center font-bold mb-6">
+              03
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body mb-2">Amplification</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">
+              Cinematic video, 2D animation, and high-performance search visibility generating qualified demand.
+            </p>
+</div>
+<div class="pt-6 border-t border-charcoal-body/10 text-deep-teal font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+            Drives Intent Inbound →
+          </div>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-low rounded-xl p-8 relative flex flex-col justify-between min-h-[300px] shadow-sm">
+<div>
+<div class="w-10 h-10 rounded-lg bg-signature-orange text-on-secondary flex items-center justify-center font-bold mb-6">
+              04
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body mb-2">Retention &amp; Ops</h3>
+<p class="font-body-sm text-body-sm text-charcoal-muted">
+              AI automation handling triage while ongoing brand retainers protect and evolve market authority.
+            </p>
+</div>
+<div class="pt-6 border-t border-charcoal-body/10 text-signature-orange font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+            Compounds Market Value
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Commercial Models Callout -->
+<section class="w-full py-20 px-6 lg:px-12 bg-sand-beige-light/40">
+<div class="max-w-7xl mx-auto space-y-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-widest text-deep-teal block mb-2">Engagement Architecture</span>
+<h2 class="font-headline-md text-headline-md text-charcoal-body">Three ways to partner with our studio.</h2>
+</div>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-deep-teal text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-deep-teal-dark transition-all" data-path="packages" href="#">
+          Explore Package Architecture
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Model 1 -->
+<div class="bg-canvas-white rounded-xl p-8 flex flex-col justify-between shadow-sm space-y-6">
+<div class="space-y-4">
+<span class="px-3 py-1 rounded bg-surface-container font-label-sm text-label-sm text-charcoal-body uppercase tracking-wider inline-block">Path 01</span>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body">Focused Project</h3>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+              Ideal for enterprises with a specific, time-sensitive requirement. Defined deliverables, milestone checkpoints, and fixed delivery schedules.
+            </p>
+</div>
+<ul class="space-y-2 text-charcoal-muted font-body-sm text-body-sm pt-4 border-t border-outline-variant/20">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[16px]">check</span>
+              Brand identity overhauls
+            </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[16px]">check</span>
+              Web &amp; digital flagship rebuilds
+            </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[16px]">check</span>
+              Commercial video shoots
+            </li>
+</ul>
+</div>
+<!-- Model 2 -->
+<div class="bg-canvas-white rounded-xl p-8 flex flex-col justify-between shadow-sm space-y-6">
+<div class="space-y-4">
+<span class="px-3 py-1 rounded bg-deep-teal-soft font-label-sm text-label-sm text-deep-teal uppercase tracking-wider inline-block">Path 02</span>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body">Monthly Growth Retainer</h3>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+              Dedicated studio bandwidth for established companies ready to execute consistent monthly content, search dominance, and digital growth cycles.
+            </p>
+</div>
+<ul class="space-y-2 text-charcoal-muted font-body-sm text-body-sm pt-4 border-t border-outline-variant/20">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[16px]">check</span>
+              Guaranteed production hours
+            </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[16px]">check</span>
+              Social, SEO &amp; motion pipelines
+            </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-teal text-[16px]">check</span>
+              Bi-weekly partner syncs
+            </li>
+</ul>
+</div>
+<!-- Model 3 -->
+<div class="bg-canvas-white rounded-xl p-8 flex flex-col justify-between shadow-sm space-y-6">
+<div class="space-y-4">
+<span class="px-3 py-1 rounded bg-signature-orange-tint font-label-sm text-label-sm text-signature-orange uppercase tracking-wider inline-block">Path 03</span>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-body">Skyward Partner</h3>
+<p class="font-body-md text-body-md text-charcoal-muted leading-relaxed">
+              A fully outsourced executive marketing and design department. Fractional Chief Brand Officer oversight backed by complete studio execution across all touchpoints.
+            </p>
+</div>
+<ul class="space-y-2 text-charcoal-muted font-body-sm text-body-sm pt-4 border-t border-outline-variant/20">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-signature-orange text-[16px]">check</span>
+              Full studio access across all 9 disciplines
+            </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-signature-orange text-[16px]">check</span>
+              Direct executive advisory
+            </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-signature-orange text-[16px]">check</span>
+              Priority turnaround SLAs
+            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Paid Entry Audit Feature Box (Deep Teal Grounding) -->
+<section class="w-full py-16 px-6 lg:px-12 bg-surface">
+<div class="max-w-7xl mx-auto rounded-2xl bg-deep-teal text-on-primary p-10 lg:p-16 relative overflow-hidden shadow-xl">
+<!-- Decorative geometric accents -->
+<div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-deep-teal-dark/50 blur-xl pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-8 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-deep-teal-dark font-label-md text-label-md uppercase tracking-widest text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">query_stats</span>
+            Strategic Diagnostic
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary leading-tight">
+            Not sure which service fits your stage? <br/>
+<span class="italic font-display-hero text-secondary-fixed">Let's find your edge.</span>
+</h2>
+<p class="font-body-lg text-body-lg text-sand-beige opacity-95 max-w-2xl leading-relaxed">
+            Our Independent 360° Review thoroughly inspects your brand positioning, digital storefront UX, search visibility footprint, and automated workflows. You receive a definitive 90-day execution roadmap, whether you hire us or not.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+<div class="flex items-center gap-2 text-body-sm text-sand-beige">
+<span class="material-symbols-outlined text-signature-orange text-[20px]">check_circle</span>
+              Brand Position Analysis
+            </div>
+<div class="flex items-center gap-2 text-body-sm text-sand-beige">
+<span class="material-symbols-outlined text-signature-orange text-[20px]">check_circle</span>
+              Full UX/Storefront Teardown
+            </div>
+<div class="flex items-center gap-2 text-body-sm text-sand-beige">
+<span class="material-symbols-outlined text-signature-orange text-[20px]">check_circle</span>
+              Actionable 90-Day Plan
+            </div>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col items-start lg:items-end justify-center">
+<div class="bg-deep-teal-dark p-6 rounded-xl w-full max-w-sm space-y-5 text-center sm:text-left">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-sand-beige block mb-1">Fixed Diagnostic Fee</span>
+<p class="font-headline-md text-headline-md text-on-primary">$750 <span class="font-body-sm text-body-sm text-sand-beige font-normal">/ One-time</span></p>
+<p class="font-body-sm text-body-sm text-sand-beige opacity-80 pt-1">Fully credited toward any full engagement if signed within 30 days.</p>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md uppercase tracking-wider shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5" data-path="start-a-project" href="#">
+              Book Brand Growth Audit
+              <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Closing Section / Ready to Build CTA -->
+<section class="w-full py-28 px-6 lg:px-12 bg-sand-beige-light text-center relative overflow-hidden">
+<div class="max-w-4xl mx-auto flex flex-col items-center space-y-8">
+<span class="font-label-md text-label-md uppercase tracking-[0.25em] text-deep-teal font-semibold">Initiate Trajectory</span>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-body leading-tight">
+        Ready to build your <span class="italic font-display-hero text-deep-teal">competitive edge?</span>
+</h2>
+<p class="font-body-lg text-body-lg text-charcoal-muted max-w-xl leading-relaxed">
+        Let's discuss where your brand stands today and assemble the exact combination of practices necessary to secure categorical leadership.
+      </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 w-full sm:w-auto">
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-lg bg-signature-orange hover:bg-signature-orange-hover text-on-secondary font-label-md text-label-md tracking-wider uppercase shadow-md transition-all transform hover:-translate-y-0.5" data-path="start-a-project" href="#">
+          Start a Project
+        </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-lg bg-surface hover:bg-surface-container text-charcoal-body font-label-md text-label-md tracking-wider uppercase transition-colors" data-path="work" href="#">
+          View Selected Work
+        </a>
+</div>
+</div>
+</section>
+<!-- Dynamic Filter Logic -->
+<script>
+    function filterServices(category, triggerBtn) {
+      // Manage active styling
+      const buttons = document.querySelectorAll('.service-pill-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-deep-teal', 'text-on-primary', 'shadow-sm');
+        btn.classList.add('bg-surface-container-low', 'text-charcoal-muted');
+      });
+      triggerBtn.classList.remove('bg-surface-container-low', 'text-charcoal-muted');
+      triggerBtn.classList.add('bg-deep-teal', 'text-on-primary', 'shadow-sm');
+
+      // Filter cards
+      const cards = document.querySelectorAll('.service-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-sand-beige-light shadow-[0_-1px_12px_rgba(44,44,44,0.03)]"><div class="max-w-7xl mx-auto px-6 lg:px-12 pt-20 pb-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16"><div class="lg:col-span-4 flex flex-col justify-between space-y-6"><div class="space-y-4"><div class="flex items-center gap-3"><img alt="Orange Kite Studio Brand Mark" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1URBz33YUnZyJrX9DX6-YOWJ2dzMXfBxtUrpPn5wDbb9WRsonmaCwiLYkaPUfPgkhufd85pzTA2PXGfgPbYVJSMAVNQEgNWKNspX02Ff3Dvp8htN1AZzKqCCRVdvGJ569sibeV17ogDXLwdHztFqY5YMmphuR6hWIaPUj-GyX9qyum0jtUIkAQxYUj1-DrnlOERVJe81ypGZFQ47Cdv7f4ih2O0fTOPDW8DEiTx9Zhi"/><span class="font-label-lg text-label-lg tracking-[0.22em] uppercase text-on-surface">Orange Kite Studio</span></div><p class="font-headline-sm text-headline-sm text-primary max-w-sm leading-snug">Play to Lead. Creative intelligence for market leaders.</p><p class="font-body-sm text-body-sm text-charcoal-muted max-w-sm">Refined brand architecture, dynamic motion, and strategic digital experiences engineered for category authority.</p></div><div class="space-y-1.5 pt-2"><span class="font-label-sm text-label-sm uppercase tracking-wider text-charcoal-muted block">Studio Presence</span><p class="font-body-sm text-body-sm text-on-surface font-medium">Lahore, Pakistan • Sargodha Roots • Global Reach</p></div></div><div class="lg:col-span-2 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Navigation</p><ul class="space-y-2.5"><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="home" href="#">Home</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="work" href="#">Work</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-primary font-semibold hover:text-signature-orange transition-colors" data-path="services" href="#">Services</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="packages" href="#">Packages</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="insights" href="#">Insights</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="about" href="#">About</a></li></ul></div><div class="lg:col-span-3 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Services</p><ul class="grid grid-cols-1 gap-2.5"><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Brand Strategy</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Social Media</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">SEO</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Video</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">2D Animation</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Web Design</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">AI Solutions</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">E-Commerce</a></li><li class="" role="none"><a class="font-body-sm text-body-sm text-charcoal-muted hover:text-signature-orange transition-colors" data-path="services" href="#">Brand Management</a></li></ul></div><div class="lg:col-span-3 space-y-4"><p class="font-label-md text-label-md uppercase tracking-wider text-primary">Editorial Dispatch</p><p class="font-body-sm text-body-sm text-charcoal-muted leading-relaxed">Receive quarterly strategic briefings on design intellect, regional consumer psychology, and market advantage.</p><form class="space-y-3 pt-1"><div class="relative"><input class="w-full h-12 px-4 rounded-lg bg-canvas-white font-body-sm text-body-sm text-on-surface placeholder:text-outline-variant shadow-[0_1px_4px_rgba(44,44,44,0.04)] focus:outline-none focus:ring-2 focus:ring-deep-teal/20 transition-all" placeholder="executive@enterprise.com" type="email"/></div><button class="w-full h-11 px-5 rounded-lg bg-deep-teal text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-deep-teal-dark hover:text-on-primary transition-all flex items-center justify-center gap-2" type="button">Subscribe</button></form></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-charcoal-muted"><p class="">© 2025 Orange Kite Studio. All rights reserved.</p><div class="flex items-center gap-6 font-label-sm text-label-sm tracking-wider uppercase"><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Service</a><a class="hover:text-on-surface transition-colors" href="#"> Lahore Studio</a></div></div></div></footer>
+</body></html>
